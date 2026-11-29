@@ -5,9 +5,9 @@
   "workday:Salesforce": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 35,
-  "workday:NVIDIA": 21,
-  "workday:Salesforce": 2
+  "workday:Adobe": 36,
+  "workday:NVIDIA": 22,
+  "workday:Salesforce": 3
  },
  "initialized": [
   "greenhouse:Stripe",
