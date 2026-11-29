@@ -5,9 +5,9 @@
   "workday:Salesforce": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 34,
-  "workday:NVIDIA": 20,
-  "workday:Salesforce": 1
+  "workday:Adobe": 35,
+  "workday:NVIDIA": 21,
+  "workday:Salesforce": 2
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -245,6 +245,7 @@
   "jobright:ServiceNow:6afb4d987d1820d918c28b00": "2026-11-18T03:41:40+00:00",
   "jobright:Shaw Industries:6aff671397dcc4fc8dcabc50": "2026-11-20T00:56:14+00:00",
   "jobright:Shure:6a989df011f73b6462c8fad5": "2026-11-28T21:27:58+00:00",
+  "jobright:Shure:6a995d758a8b765bc55f2aaf": "2026-11-29T02:26:11+00:00",
   "jobright:Shure:6a9a266d90a313642c65493f": "2026-11-27T23:43:23+00:00",
   "jobright:Signify:6ae38b01d45dc30fb7d2a669": "2026-11-20T16:31:12+00:00",
   "jobright:Signify:6ae4ffc1eab1f9673097ed14": "2026-11-21T18:15:00+00:00",
