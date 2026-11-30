@@ -1,11 +1,13 @@
 {
  "error_detail": {
   "workday:Adobe": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
-  "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
+  "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
+  "workday:Salesforce": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 2,
-  "workday:NVIDIA": 2
+  "workday:Adobe": 3,
+  "workday:NVIDIA": 3,
+  "workday:Salesforce": 1
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,7 +54,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-11-29",
+ "last_heartbeat": "2026-11-30",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -134,6 +136,7 @@
   "jobright:Duolingo:6aed9e82c7498922fe0c37d4": "2026-11-18T03:41:40+00:00",
   "jobright:Electric Power Engineers:6b04c4822d88b678f1179a0a": "2026-11-24T01:46:23+00:00",
   "jobright:Emerson:6aa45895422289703bd66433": "2026-11-18T03:41:40+00:00",
+  "jobright:Enterprise Mobility:6b0dd7e139539c788e6dc7cd": "2026-11-30T22:45:44+00:00",
   "jobright:Epic Games:6abbf6ed7119e56191cea605": "2026-11-18T03:41:40+00:00",
   "jobright:Fanatics:6af9ae589501ee962015ef02": "2026-11-18T03:41:40+00:00",
   "jobright:Fanatics:6af9ae59a68705504beba39f": "2026-11-18T03:41:40+00:00",
@@ -180,6 +183,7 @@
   "jobright:Koch:6adeacb30a4cc7090f97c429": "2026-11-18T03:41:40+00:00",
   "jobright:L3Harris Technologies:6af8232142ae65e2c8f3b187": "2026-11-18T03:41:40+00:00",
   "jobright:Legrand:6af32503769e9374033c3262": "2026-11-18T03:41:40+00:00",
+  "jobright:LexisNexis Risk Solutions:6b0d95e42899ca384738809e": "2026-11-30T22:45:44+00:00",
   "jobright:Lowe's Companies, Inc.:6aa863d72ed333b4ea5cf374": "2026-11-18T03:41:40+00:00",
   "jobright:Lucid Software:6afe37970324c008a17e5806": "2026-11-19T01:58:37+00:00",
   "jobright:Lucid Software:6afe379d758942b6422b88a3": "2026-11-19T01:58:37+00:00",
@@ -230,6 +234,7 @@
   "jobright:RoboNexis:6b02ef9df4f339a8f62b3807": "2026-11-22T18:38:35+00:00",
   "jobright:Rubrik:6af37386f6053e296fc7caac": "2026-11-25T04:30:30+00:00",
   "jobright:Rubrik:6b05e5113e56157448ed18e7": "2026-11-25T04:30:30+00:00",
+  "jobright:S&T Bank:6b0d937a4ecd54c2a7ec8aef": "2026-11-30T22:45:44+00:00",
   "jobright:SAS:6af8a5564ddfc50167b98c71": "2026-11-18T03:41:40+00:00",
   "jobright:SAS:6af8ad995c0a9086f36133b2": "2026-11-18T03:41:40+00:00",
   "jobright:SECU:6b0495b17bec27df08f923c8": "2026-11-24T01:46:23+00:00",
@@ -319,6 +324,7 @@
   "lever:Palantir:e0010393-c300-446f-bf67-fa2ef067f16f": "2026-11-18T02:33:09+00:00",
   "lever:Palantir:e6789b17-62fb-4226-a079-f8c17ff19e2d": "2026-11-18T02:33:09+00:00",
   "lever:Palantir:e6ff8bf2-135e-474d-ad37-24f490ae1dd2": "2026-11-18T02:33:09+00:00",
+  "sig:addepar|technical product management intern adx summer 2027|new york": "2026-11-18T03:41:40+00:00",
   "sig:addepar|technical product management intern adx summer 2027|new york city metropolitan area": "2026-11-18T03:41:40+00:00",
   "sig:addepar|technical product management intern adx|new york": "2026-11-18T03:41:40+00:00",
   "sig:adobe|2027 mba intern product manager|san jose": "2026-11-18T03:41:40+00:00",
@@ -375,6 +381,7 @@
   "sig:duolingo|product manager mba intern|pittsburgh": "2026-11-18T03:41:40+00:00",
   "sig:electric power engineers|product management intern|austin": "2026-11-24T01:46:23+00:00",
   "sig:emerson|software product management intern|austin": "2026-11-18T03:41:40+00:00",
+  "sig:enterprise mobility|product management internship summer 2027|st louis": "2026-11-30T22:45:44+00:00",
   "sig:epic games|product management intern|cary": "2026-11-18T03:41:40+00:00",
   "sig:fanatics|summer 2027 internship product intern|coppell": "2026-11-18T03:41:40+00:00",
   "sig:fanatics|summer 2027 internship product intern|new york": "2026-11-18T03:41:40+00:00",
@@ -419,6 +426,7 @@
   "sig:koch|product management intern|minneapolis": "2026-11-18T03:41:40+00:00",
   "sig:l3harris technologies|product management intern lynchburg va|lynchburg": "2026-11-18T03:41:40+00:00",
   "sig:legrand|product management intern|syracuse": "2026-11-18T03:41:40+00:00",
+  "sig:lexisnexis risk solutions|product management intern insurance|alpharetta": "2026-11-30T22:45:44+00:00",
   "sig:lowe s companies inc|digital product management undergrad internship summer 2027|charlotte": "2026-11-18T03:41:40+00:00",
   "sig:lucid software|product management internship summer 2027|raleigh": "2026-11-19T01:58:37+00:00",
   "sig:lucid software|product management internship summer 2027|salt lake city": "2026-11-19T01:58:37+00:00",
@@ -477,6 +485,7 @@
   "sig:rockwool group|associate product mgmt intern 1 year duration full time in chicago il|chicago": "2026-11-27T15:37:58+00:00",
   "sig:rubrik|product management intern msp winter 2027|palo alto": "2026-11-25T04:30:30+00:00",
   "sig:rubrik|product management intern rcv summer 2027|palo alto": "2026-11-25T04:30:30+00:00",
+  "sig:s t bank|intern systems product management|united states": "2026-11-30T22:45:44+00:00",
   "sig:sagesure|software product management intern|chicago": "2026-11-21T23:19:32+00:00",
   "sig:salesforce|summer 2027 intern product management|san francisco": "2026-11-21T03:32:29+00:00",
   "sig:samsung semiconductor|product management tools and automation intern|plano": "2026-11-20T22:47:52+00:00",
