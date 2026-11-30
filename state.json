@@ -1,13 +1,11 @@
 {
  "error_detail": {
   "workday:Adobe": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
-  "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
-  "workday:Salesforce": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
+  "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 1,
-  "workday:NVIDIA": 1,
-  "workday:Salesforce": 1
+  "workday:Adobe": 2,
+  "workday:NVIDIA": 2
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -269,6 +267,7 @@
   "jobright:Tesla:6b0389e6754c32e575311ffb": "2026-11-23T04:03:19+00:00",
   "jobright:TikTok:6a30da6443732c05812e3f5e": "2026-11-18T03:41:40+00:00",
   "jobright:TikTok:6a651cf58d53603449607947": "2026-11-18T03:41:40+00:00",
+  "jobright:TikTok:6a7ade8c67a1ad0bc53d47f8": "2026-11-30T09:22:26+00:00",
   "jobright:TikTok:6a7c2fc8a346cb6c8d5ed2d0": "2026-11-25T04:30:30+00:00",
   "jobright:TikTok:6a88ee484afae74a0834e21a": "2026-11-18T03:41:40+00:00",
   "jobright:TikTok:6a8ce2c3d34f700f87fd30a1": "2026-11-18T12:13:04+00:00",
@@ -507,6 +506,7 @@
   "sig:teradata|product manager intern agentic developer platform|san diego": "2026-11-21T03:32:29+00:00",
   "sig:tesla|internship product manager residential energy engineering winter spring 2027|palo alto": "2026-11-23T04:03:19+00:00",
   "sig:tiktok|ai product manager intern tiktok product social 2027 summer|san jose": "2026-11-18T03:41:40+00:00",
+  "sig:tiktok|ai safety evaluation governance product manager intern tiktok platform responsibility feed safety 2027 summer|san jose": "2026-11-30T09:22:26+00:00",
   "sig:tiktok|creative product manager intern international advertising creative and brand innovation 2027 summer intern global monetization product and technology 2027 start|san jose": "2026-11-21T18:15:00+00:00",
   "sig:tiktok|creative product operations intern international advertising creative and brand innovation 2027 summer intern global monetization product and technology 2027 start|san jose": "2026-11-21T18:15:00+00:00",
   "sig:tiktok|geo content product manager intern tiktok local services 2027 start|san jose": "2026-11-28T13:55:09+00:00",
