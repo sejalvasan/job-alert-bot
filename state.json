@@ -1,13 +1,11 @@
 {
  "error_detail": {
   "workday:Adobe": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
-  "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
-  "workday:Salesforce": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
+  "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 3,
-  "workday:NVIDIA": 3,
-  "workday:Salesforce": 1
+  "workday:Adobe": 4,
+  "workday:NVIDIA": 4
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -71,6 +69,7 @@
   "jobright:Allied Solutions LLC:6ad1310c3d3a5aa909b388ac": "2026-11-28T21:27:58+00:00",
   "jobright:Amazon:6a722b0b71acd469eeda6576": "2026-11-18T03:41:40+00:00",
   "jobright:Amazon:6a87975925fc4e7ae3daddd7": "2026-11-18T03:41:40+00:00",
+  "jobright:American Modern Insurance Group:6b0e518ebfbd3c7230fb1a73": "2026-12-01T11:14:24+00:00",
   "jobright:Appian:6a626314f805ef6ff4232944": "2026-11-29T18:53:47+00:00",
   "jobright:AriensCo:6b007d6c0f536e0ba72745b9": "2026-11-20T22:47:52+00:00",
   "jobright:Aspen Technology:6aaaeb558e1bf0f764af74a7": "2026-11-20T22:47:52+00:00",
@@ -129,6 +128,7 @@
   "jobright:Docusign:6b07367bfbcb892eea5e1682": "2026-11-25T23:24:44+00:00",
   "jobright:Docusign:6b0736f6fbcb892eea5e16f6": "2026-11-25T23:24:44+00:00",
   "jobright:Docusign:6b07437b6c5083822fdc83ac": "2026-11-25T23:24:44+00:00",
+  "jobright:Docusign:6b0e2dd94029c9324c3de150": "2026-12-01T11:14:24+00:00",
   "jobright:Dorman Products:6ad1767118608b6f36f8437f": "2026-11-28T13:55:09+00:00",
   "jobright:Dorman Products:6af5b849323c531f31e2c433": "2026-11-28T13:55:09+00:00",
   "jobright:Dorman Products:6af85fb434e2d29dcb754963": "2026-11-28T13:55:09+00:00",
@@ -137,6 +137,7 @@
   "jobright:Electric Power Engineers:6b04c4822d88b678f1179a0a": "2026-11-24T01:46:23+00:00",
   "jobright:Emerson:6aa45895422289703bd66433": "2026-11-18T03:41:40+00:00",
   "jobright:Enterprise Mobility:6b0dd7e139539c788e6dc7cd": "2026-11-30T22:45:44+00:00",
+  "jobright:Enterprise:6b0e174f0b5cbee9a01eccfd": "2026-12-01T11:14:24+00:00",
   "jobright:Epic Games:6abbf6ed7119e56191cea605": "2026-11-18T03:41:40+00:00",
   "jobright:Fanatics:6af9ae589501ee962015ef02": "2026-11-18T03:41:40+00:00",
   "jobright:Fanatics:6af9ae59a68705504beba39f": "2026-11-18T03:41:40+00:00",
@@ -193,6 +194,7 @@
   "jobright:Medline:6adf948f5dc7953215a4078c": "2026-11-26T15:19:53+00:00",
   "jobright:Method:6b009f790f536e0ba7275a35": "2026-11-20T22:47:52+00:00",
   "jobright:Metropolitan Transportation Authority:6adb71b69e3e874dbfb9fdf3": "2026-11-18T03:41:40+00:00",
+  "jobright:Metropolitan Transportation Authority:6b0e013f2899ca384738c5fc": "2026-12-01T11:14:24+00:00",
   "jobright:Micron Technology:6ae10c716679108488c4070f": "2026-11-19T18:43:49+00:00",
   "jobright:Mohawk Industries:6afa1e019501ee962015fc2d": "2026-11-18T03:41:40+00:00",
   "jobright:Molex:6adce5dd9e3e874dbfba5861": "2026-11-18T03:41:40+00:00",
@@ -305,6 +307,7 @@
   "jobright:Walmart:6b00ae38dfa58e4c244dd655": "2026-11-21T03:32:29+00:00",
   "jobright:Zebra Technologies:6adfcb9e5dc7953215a43088": "2026-11-18T03:41:40+00:00",
   "jobright:Zebra Technologies:6b04a615b4933fb9f43600ec": "2026-11-24T01:46:23+00:00",
+  "jobright:Zebra Technologies:6b0e1edc3b4fc075c775ce54": "2026-12-01T11:14:24+00:00",
   "jobright:Zurn Elkay Water Solutions:6aac67da2e757fcb5c8b56d0": "2026-11-20T16:31:12+00:00",
   "jobright:ai.moms:6afda6d126d1f35210ca64fa": "2026-11-18T20:33:58+00:00",
   "jobright:ai.moms\u2122:6b038a61adf53adef40e03af": "2026-11-23T04:03:19+00:00",
@@ -332,6 +335,7 @@
   "sig:allied solutions llc|product management intern risk management|saint paul": "2026-11-28T21:27:58+00:00",
   "sig:amazon|2027 amazon leadership accelerator ala product manager internship|seattle": "2026-11-18T03:41:40+00:00",
   "sig:amazon|product manager technical pmt intern summer 2027|seattle": "2026-11-18T02:33:09+00:00",
+  "sig:american modern insurance group|long term product internship|cincinnati": "2026-12-01T11:14:24+00:00",
   "sig:apexanalytix|product management devops intern summer 2027|greensboro": "2026-11-18T03:41:40+00:00",
   "sig:appian|product manager intern|mclean": "2026-11-29T18:53:47+00:00",
   "sig:ariensco|product management intern|brillion": "2026-11-20T22:47:52+00:00",
@@ -374,6 +378,7 @@
   "sig:digikey|product management supplier development intern|thief river falls": "2026-11-18T03:41:40+00:00",
   "sig:doble megger|product manager intern|dallas": "2026-11-20T00:56:14+00:00",
   "sig:docusign|product manager intern abuse protection|san francisco": "2026-11-25T23:24:44+00:00",
+  "sig:docusign|product manager intern innovation|san francisco": "2026-12-01T11:14:24+00:00",
   "sig:docusign|product manager intern|san francisco": "2026-11-21T03:32:29+00:00",
   "sig:dorman products|heavy duty product intern|colmar": "2026-11-28T13:55:09+00:00",
   "sig:dorman products|product intern job details dorman products|colmar": "2026-11-28T13:55:09+00:00",
@@ -382,6 +387,7 @@
   "sig:electric power engineers|product management intern|austin": "2026-11-24T01:46:23+00:00",
   "sig:emerson|software product management intern|austin": "2026-11-18T03:41:40+00:00",
   "sig:enterprise mobility|product management internship summer 2027|st louis": "2026-11-30T22:45:44+00:00",
+  "sig:enterprise|product management internship summer 2027|st louis": "2026-12-01T11:14:24+00:00",
   "sig:epic games|product management intern|cary": "2026-11-18T03:41:40+00:00",
   "sig:fanatics|summer 2027 internship product intern|coppell": "2026-11-18T03:41:40+00:00",
   "sig:fanatics|summer 2027 internship product intern|new york": "2026-11-18T03:41:40+00:00",
@@ -436,6 +442,7 @@
   "sig:medline|product management intern summer 2027|northfield": "2026-11-26T15:19:53+00:00",
   "sig:method|residency internship program product management|charlotte": "2026-11-20T22:47:52+00:00",
   "sig:metropolitan transportation authority|data analytics product management emerging talent intern spring|new york": "2026-11-18T03:41:40+00:00",
+  "sig:metropolitan transportation authority|data analytics product management emerging talent intern summer|new york": "2026-12-01T11:14:24+00:00",
   "sig:micron technology|intern cmbu product management|san jose": "2026-11-19T18:43:49+00:00",
   "sig:mohawk industries|product management intern summer 2027 job details mohawk industries|calhoun": "2026-11-18T03:41:40+00:00",
   "sig:molex|molex product management internship 2027 aerospace defense solutions|georgetown": "2026-11-18T03:41:40+00:00",
@@ -546,6 +553,7 @@
   "sig:vertiv|product management intern mba summer 2027|delaware": "2026-11-28T21:27:58+00:00",
   "sig:vertiv|product management intern summer 2027|delaware": "2026-11-18T03:41:40+00:00",
   "sig:walmart|summer 2027 mba intern apd product manager mba|bentonville": "2026-11-21T03:32:29+00:00",
+  "sig:zebra technologies|2027 summer internship us gen ai product management|holtsville": "2026-12-01T11:14:24+00:00",
   "sig:zebra technologies|2027 summer internship us product management|lincolnshire": "2026-11-18T03:41:40+00:00",
   "sig:zurn elkay water solutions|product management intern summer 2027|paso robles": "2026-11-20T16:31:12+00:00",
   "workday:NVIDIA:JR2025670": "2026-11-18T03:41:40+00:00",
