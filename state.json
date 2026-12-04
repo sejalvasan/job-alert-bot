@@ -1,9 +1,13 @@
 {
  "error_detail": {
-  "workday:Adobe": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
+  "workday:Adobe": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
+  "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
+  "workday:Salesforce": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 8
+  "workday:Adobe": 9,
+  "workday:NVIDIA": 1,
+  "workday:Salesforce": 1
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -290,6 +294,7 @@
   "jobright:State Street:6affdc3b865dbcc3f26feee5": "2026-11-20T07:55:49+00:00",
   "jobright:T-Mobile:6af64c62323c531f31e31f23": "2026-11-18T03:41:40+00:00",
   "jobright:TE Connectivity:6b11c43e1ea92104b5f856ae": "2026-12-04T07:21:33+00:00",
+  "jobright:Tanium:6b13074b593d8542eff536f8": "2026-12-04T23:16:03+00:00",
   "jobright:Teamworks:6ae4b729d7424a2a828e7d52": "2026-11-21T18:15:00+00:00",
   "jobright:Tencent:6a97143fe4e60e4b8da5be99": "2026-11-20T22:47:52+00:00",
   "jobright:Tencent:6a971450246d697dcee033ab": "2026-11-20T22:47:52+00:00",
@@ -587,6 +592,7 @@
   "sig:springs window fashions|product management internship summer 2027|middleton": "2026-11-18T03:41:40+00:00",
   "sig:state street|state street product management team business analyst summer internship 2027|boston": "2026-11-20T07:55:49+00:00",
   "sig:t mobile|summer 2027 data product internship|bellevue": "2026-11-18T03:41:40+00:00",
+  "sig:tanium|product management intern summer 2027|addison": "2026-12-04T23:16:03+00:00",
   "sig:te connectivity|product management intern|middletown": "2026-12-04T07:21:33+00:00",
   "sig:teamworks|product management mba intern|united states": "2026-11-21T18:15:00+00:00",
   "sig:tencent|tencent cloud cpaas product management intern|los angeles": "2026-11-20T22:47:52+00:00",
