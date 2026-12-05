@@ -1,13 +1,11 @@
 {
  "error_detail": {
   "workday:Adobe": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
-  "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
-  "workday:Salesforce": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
+  "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 10,
-  "workday:NVIDIA": 2,
-  "workday:Salesforce": 2
+  "workday:Adobe": 11,
+  "workday:NVIDIA": 3
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -148,6 +146,7 @@
   "jobright:Electric Power Engineers:6b04c4822d88b678f1179a0a": "2026-11-24T01:46:23+00:00",
   "jobright:Emerson:6aa45895422289703bd66433": "2026-11-18T03:41:40+00:00",
   "jobright:Entegris:6af6284180054650a5e7ca9c": "2026-12-04T16:10:30+00:00",
+  "jobright:Entegris:6af74489c7349029d7093e38": "2026-12-05T13:33:50+00:00",
   "jobright:Enterprise Mobility:6b0dd7e139539c788e6dc7cd": "2026-11-30T22:45:44+00:00",
   "jobright:Enterprise:6b0e174f0b5cbee9a01eccfd": "2026-12-01T11:14:24+00:00",
   "jobright:Epic Games:6abbf6ed7119e56191cea605": "2026-11-18T03:41:40+00:00",
@@ -284,6 +283,8 @@
   "jobright:Shure:6a989df011f73b6462c8fad5": "2026-11-28T21:27:58+00:00",
   "jobright:Shure:6a995d758a8b765bc55f2aaf": "2026-11-29T02:26:11+00:00",
   "jobright:Shure:6a9a266d90a313642c65493f": "2026-11-27T23:43:23+00:00",
+  "jobright:Shure:6b137e82de6c72603b51280a": "2026-12-05T13:33:50+00:00",
+  "jobright:Shure:6b138e1d77e3753873e1edca": "2026-12-05T13:33:50+00:00",
   "jobright:Signify:6ae38b01d45dc30fb7d2a669": "2026-11-20T16:31:12+00:00",
   "jobright:Signify:6ae4ffc1eab1f9673097ed14": "2026-11-21T18:15:00+00:00",
   "jobright:Snowflake:6b0619c40e7eacd1ea646171": "2026-11-25T04:30:30+00:00",
@@ -375,6 +376,7 @@
   "jobright:apexanalytix:6afcc6712ac165125e4cc701": "2026-11-18T03:41:40+00:00",
   "jobright:iCapital:6b0090050f536e0ba7275100": "2026-11-20T22:47:52+00:00",
   "jobright:iHeartMedia:6b134d8d1d0a5ca530b42ee6": "2026-12-05T04:25:07+00:00",
+  "jobright:iHeartMedia:6b13914a19a2251d9057dd18": "2026-12-05T13:33:50+00:00",
   "lever:Palantir:2ad0ab10-34c3-410d-883b-8052864a95cd": "2026-11-18T02:33:09+00:00",
   "lever:Palantir:315f695d-04d1-4a9a-848e-cb2bec7a997e": "2026-11-18T02:33:09+00:00",
   "lever:Palantir:4d29249a-d7e8-4c39-880d-3b35d7b2f6f6": "2026-11-18T02:33:09+00:00",
@@ -455,6 +457,7 @@
   "sig:dwyeromega|product management intern pressure force|michigan city": "2026-12-03T11:21:24+00:00",
   "sig:electric power engineers|product management intern|austin": "2026-11-24T01:46:23+00:00",
   "sig:emerson|software product management intern|austin": "2026-11-18T03:41:40+00:00",
+  "sig:entegris|associate product manager intern|chaska": "2026-12-05T13:33:50+00:00",
   "sig:entegris|product management intern|rockrimmon": "2026-12-04T16:10:30+00:00",
   "sig:enterprise mobility|product management internship summer 2027|st louis": "2026-11-30T22:45:44+00:00",
   "sig:enterprise|product management internship summer 2027|st louis": "2026-12-01T11:14:24+00:00",
