@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 11,
-  "workday:NVIDIA": 3
+  "workday:Adobe": 12,
+  "workday:NVIDIA": 4
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,7 +52,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-04",
+ "last_heartbeat": "2026-12-05",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -123,6 +123,7 @@
   "jobright:CoStar Group:6b048a3458147eafa29936fb": "2026-11-24T01:46:23+00:00",
   "jobright:Coinbase:6aa08bdb500b01124c779b73": "2026-11-18T03:41:40+00:00",
   "jobright:CrowdStrike:6afe06bc8cffea7c97c8f73d": "2026-11-19T01:58:37+00:00",
+  "jobright:Danfoss:6b145a12b9ba3f5e952ff1b3": "2026-12-05T21:27:30+00:00",
   "jobright:Databricks:6a5908d763a8f619507bfd68": "2026-11-18T03:41:40+00:00",
   "jobright:Dell Technologies:6ae3830c77c09cb3bd4a696e": "2026-11-18T03:41:40+00:00",
   "jobright:DigiKey:6afca486d86c15318a38ccb3": "2026-11-18T03:41:40+00:00",
@@ -266,6 +267,7 @@
   "jobright:SAS:6af8a5564ddfc50167b98c71": "2026-11-18T03:41:40+00:00",
   "jobright:SAS:6af8ad995c0a9086f36133b2": "2026-11-18T03:41:40+00:00",
   "jobright:SECU:6b0495b17bec27df08f923c8": "2026-11-24T01:46:23+00:00",
+  "jobright:STERIS:6ada23a6e4b94611ab8595df": "2026-12-05T21:27:30+00:00",
   "jobright:SageSure:6ac95412c3a8af9c54a0a4df": "2026-11-21T23:19:32+00:00",
   "jobright:SageSure:6b11c98da7230599b17dc46c": "2026-12-04T07:21:33+00:00",
   "jobright:Salesforce:6b00c43b89d8ca1e849595f8": "2026-11-21T03:32:29+00:00",
@@ -441,6 +443,7 @@
   "sig:crowdstrike|mba product manager intern|sunnyvale": "2026-11-19T01:58:37+00:00",
   "sig:csaa insurance group|product strategy development intern|arizona": "2026-11-21T03:32:29+00:00",
   "sig:cues inc|product management intern job details our team|overland park": "2026-11-28T13:55:09+00:00",
+  "sig:danfoss|product management intern|minneapolis": "2026-12-05T21:27:30+00:00",
   "sig:databricks|product management intern summer 2027|bellevue": "2026-11-18T02:33:09+00:00",
   "sig:dell technologies|isg product management graduate internship|round rock": "2026-11-18T03:41:40+00:00",
   "sig:digikey|product management supplier development intern|thief river falls": "2026-11-18T03:41:40+00:00",
@@ -601,6 +604,7 @@
   "sig:springs window fashions|product management dashboard analytic internship summer 2027|middleton": "2026-11-18T03:41:40+00:00",
   "sig:springs window fashions|product management internship summer 2027|middleton": "2026-11-18T03:41:40+00:00",
   "sig:state street|state street product management team business analyst summer internship 2027|boston": "2026-11-20T07:55:49+00:00",
+  "sig:steris|product management intern summer 2027|mentor": "2026-12-05T21:27:30+00:00",
   "sig:t mobile|summer 2027 data product internship|bellevue": "2026-11-18T03:41:40+00:00",
   "sig:tanium|product management intern summer 2027|addison": "2026-12-04T23:16:03+00:00",
   "sig:te connectivity|product management intern|middletown": "2026-12-04T07:21:33+00:00",
