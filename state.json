@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 13,
-  "workday:NVIDIA": 5
+  "workday:Adobe": 14,
+  "workday:NVIDIA": 6
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -306,6 +306,7 @@
   "jobright:Teradata:6b00e84e2ad6cde5ef24ff18": "2026-11-21T03:32:29+00:00",
   "jobright:Teradata:6b03be5dba759e898387b91a": "2026-11-23T14:26:56+00:00",
   "jobright:Tesla:6b0389e6754c32e575311ffb": "2026-11-23T04:03:19+00:00",
+  "jobright:The Peacock Inn:6b14f480741fcdbeaa472754": "2026-12-06T10:48:53+00:00",
   "jobright:TikTok:6a30da6443732c05812e3f5e": "2026-11-18T03:41:40+00:00",
   "jobright:TikTok:6a651cf58d53603449607947": "2026-11-18T03:41:40+00:00",
   "jobright:TikTok:6a73f26532ebbc14ffb516df": "2026-12-04T16:10:30+00:00",
@@ -614,6 +615,7 @@
   "sig:teradata|ai studio product manager intern|san diego": "2026-11-20T07:55:49+00:00",
   "sig:teradata|product manager intern agentic developer platform|san diego": "2026-11-21T03:32:29+00:00",
   "sig:tesla|internship product manager residential energy engineering winter spring 2027|palo alto": "2026-11-23T04:03:19+00:00",
+  "sig:the peacock inn|for credit product management merchandising intern spring 2027|hamilton township": "2026-12-06T10:48:53+00:00",
   "sig:tiktok|ai agent product manager intern tiktok product infrastructure customer service platform 2027 summer|san jose": "2026-12-04T16:10:30+00:00",
   "sig:tiktok|ai product manager intern tiktok product social 2027 summer|san jose": "2026-11-18T03:41:40+00:00",
   "sig:tiktok|ai product operations intern tiktok platform responsibility teen experiences 2027 summer|san jose": "2026-12-04T16:10:30+00:00",
