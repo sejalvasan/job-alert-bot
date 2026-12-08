@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 19,
-  "workday:NVIDIA": 11
+  "workday:Adobe": 20,
+  "workday:NVIDIA": 12
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,7 +52,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-07",
+ "last_heartbeat": "2026-12-08",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -160,6 +160,7 @@
   "jobright:Federal Express Corporation:6b05fb1c460ce5352ae3d370": "2026-11-25T04:30:30+00:00",
   "jobright:FieldPulse:6af7958fe3d8d612bf425236": "2026-11-18T03:41:40+00:00",
   "jobright:FieldPulse:6b16f7edde7588c096cae382": "2026-12-07T22:44:34+00:00",
+  "jobright:FieldPulse:6b182fd1f28a70c909496038": "2026-12-08T19:52:50+00:00",
   "jobright:First Resonance:6b03d6cf5da88988c83fe146": "2026-11-23T14:26:56+00:00",
   "jobright:Fiskars Group:6aff7ffb72b9be3685292b13": "2026-11-20T00:56:14+00:00",
   "jobright:FreshDirect:6b00b40bd1fe3bc162e3e2a7": "2026-11-21T03:32:29+00:00",
@@ -238,12 +239,15 @@
   "jobright:NVIDIA:6b07704c6c5083822fdc9aeb": "2026-11-27T23:43:23+00:00",
   "jobright:NVIDIA:6b07aacc1c953ffe4a37de3d": "2026-12-02T09:02:49+00:00",
   "jobright:NVIDIA:6b1747b5b9f85466568f51fb": "2026-12-08T07:53:36+00:00",
+  "jobright:NVIDIA:6b1844ce125a56f8b6ca14cc": "2026-12-08T19:52:50+00:00",
   "jobright:NetApp:6af8956a35427cce9bb2e4c1": "2026-11-18T03:41:40+00:00",
   "jobright:Nikkiso Clean Energy & Industrial Gases:6b062a08460ce5352ae3ebf7": "2026-11-25T04:30:30+00:00",
   "jobright:Nikkiso Clean Energy & Industrial Gases:6b0650b887d3139cb4fa0991": "2026-11-25T14:52:51+00:00",
   "jobright:OpenSesame:6b0775b82c2b1d2eebe151cb": "2026-11-26T05:14:23+00:00",
   "jobright:Oshkosh Corporation:6b0460e521f0a1e0c849a5b6": "2026-11-24T01:46:23+00:00",
   "jobright:PCB Piezotronics, Inc.:6afccd17d163750294926dac": "2026-11-18T03:41:40+00:00",
+  "jobright:Panasonic Appliances Refrigeration Systems de M\u00e9xico S. A. de C. V.:6b183dc92577beec1bc14dd9": "2026-12-08T19:52:50+00:00",
+  "jobright:Panasonic Energy Corporation of North America:6b18406ba54f2b9c74e65655": "2026-12-08T19:52:50+00:00",
   "jobright:Panduit:6b119e033e3468f6f3db8313": "2026-12-04T07:21:33+00:00",
   "jobright:ParetoHealth:6ae88d40a2a252e21942745b": "2026-11-24T01:46:23+00:00",
   "jobright:Pierce Manufacturing:6b0479e5a72582cade08ddf7": "2026-11-24T01:46:23+00:00",
@@ -382,6 +386,7 @@
   "jobright:ai.moms\u2122:6b04d94e13646880439e5df9": "2026-11-24T11:39:23+00:00",
   "jobright:ai.moms\u2122:6b0c28f14f5bb7ef3fe1815e": "2026-11-29T18:53:47+00:00",
   "jobright:ai.moms\u2122:6b13644cde6c72603b5120ed": "2026-12-05T04:25:07+00:00",
+  "jobright:ai.moms\u2122:6b180305f28a70c909494bea": "2026-12-08T19:52:50+00:00",
   "jobright:apexanalytix:6af4764e3a9a26aee709d650": "2026-12-04T07:21:33+00:00",
   "jobright:apexanalytix:6afcc6712ac165125e4cc701": "2026-11-18T03:41:40+00:00",
   "jobright:iCapital:6b0090050f536e0ba7275100": "2026-11-20T22:47:52+00:00",
@@ -570,6 +575,8 @@
   "sig:palantir|year at palantir forward deployed software engineer internship commercial|new york": "2026-11-18T02:33:09+00:00",
   "sig:palantir|year at palantir forward deployed software engineer internship usg|new york": "2026-11-18T02:33:09+00:00",
   "sig:palantir|year at palantir forward deployed software engineer internship usg|washington": "2026-11-18T02:33:09+00:00",
+  "sig:panasonic appliances refrigeration systems de m xico s a de c v|product management intern device solutions|newark": "2026-12-08T19:52:50+00:00",
+  "sig:panasonic energy corporation of north america|product management intern device solutions|newark": "2026-12-08T19:52:50+00:00",
   "sig:panduit|product management intern|tinley park": "2026-12-04T07:21:33+00:00",
   "sig:paretohealth|product manager summer intern|philadelphia": "2026-11-24T01:46:23+00:00",
   "sig:pcb piezotronics inc|product management sales intern|depew": "2026-11-18T03:41:40+00:00",
