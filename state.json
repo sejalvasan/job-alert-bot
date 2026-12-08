@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 18,
-  "workday:NVIDIA": 10
+  "workday:Adobe": 19,
+  "workday:NVIDIA": 11
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -86,6 +86,7 @@
   "jobright:BNY:6abec221d9621c5b28391300": "2026-11-18T03:41:40+00:00",
   "jobright:BNY:6abec22e372c01f6cd725727": "2026-11-18T03:41:40+00:00",
   "jobright:BSH Home Appliances Corporation - North America:6b00956fdfa58e4c244dc897": "2026-11-20T22:47:52+00:00",
+  "jobright:BSH Home Appliances Corporation - North America:6b173713de7588c096cb1108": "2026-12-08T07:53:36+00:00",
   "jobright:Badger Meter:6af2034d0cb834dad9322115": "2026-12-02T09:02:49+00:00",
   "jobright:BetaNXT:6b09a5bf62c6023db30220e2": "2026-11-27T23:43:23+00:00",
   "jobright:Blackhawk Network:6a95b6b44c22023a079354f5": "2026-11-26T23:54:35+00:00",
@@ -219,6 +220,8 @@
   "jobright:Metropolitan Transportation Authority:6adb71b69e3e874dbfb9fdf3": "2026-11-18T03:41:40+00:00",
   "jobright:Metropolitan Transportation Authority:6b0e013f2899ca384738c5fc": "2026-12-01T11:14:24+00:00",
   "jobright:Micron Technology:6ae10c716679108488c4070f": "2026-11-19T18:43:49+00:00",
+  "jobright:Micron Technology:6b175f0fd3076a5cf9a9c0de": "2026-12-08T07:53:36+00:00",
+  "jobright:Midwest BankCentre:6b172204bacfefb9f725cb52": "2026-12-08T07:53:36+00:00",
   "jobright:Mohawk Industries:6afa1e019501ee962015fc2d": "2026-11-18T03:41:40+00:00",
   "jobright:Molex:6adce5dd9e3e874dbfba5861": "2026-11-18T03:41:40+00:00",
   "jobright:Molex:6af7b168c7349029d709838b": "2026-11-18T03:41:40+00:00",
@@ -234,6 +237,7 @@
   "jobright:NVIDIA:6b076329fbcb892eea5e2aeb": "2026-11-26T05:14:23+00:00",
   "jobright:NVIDIA:6b07704c6c5083822fdc9aeb": "2026-11-27T23:43:23+00:00",
   "jobright:NVIDIA:6b07aacc1c953ffe4a37de3d": "2026-12-02T09:02:49+00:00",
+  "jobright:NVIDIA:6b1747b5b9f85466568f51fb": "2026-12-08T07:53:36+00:00",
   "jobright:NetApp:6af8956a35427cce9bb2e4c1": "2026-11-18T03:41:40+00:00",
   "jobright:Nikkiso Clean Energy & Industrial Gases:6b062a08460ce5352ae3ebf7": "2026-11-25T04:30:30+00:00",
   "jobright:Nikkiso Clean Energy & Industrial Gases:6b0650b887d3139cb4fa0991": "2026-11-25T14:52:51+00:00",
@@ -308,6 +312,7 @@
   "jobright:Teradata:6b00e84e2ad6cde5ef24ff18": "2026-11-21T03:32:29+00:00",
   "jobright:Teradata:6b03be5dba759e898387b91a": "2026-11-23T14:26:56+00:00",
   "jobright:Tesla:6b0389e6754c32e575311ffb": "2026-11-23T04:03:19+00:00",
+  "jobright:The Church of Jesus Christ of Latter-day Saints:6b1741bdde7588c096cb19c9": "2026-12-08T07:53:36+00:00",
   "jobright:The Peacock Inn:6b14f480741fcdbeaa472754": "2026-12-06T10:48:53+00:00",
   "jobright:TikTok:6a30da6443732c05812e3f5e": "2026-11-18T03:41:40+00:00",
   "jobright:TikTok:6a651cf58d53603449607947": "2026-11-18T03:41:40+00:00",
@@ -532,6 +537,7 @@
   "sig:metropolitan transportation authority|data analytics product management emerging talent intern spring|new york": "2026-11-18T03:41:40+00:00",
   "sig:metropolitan transportation authority|data analytics product management emerging talent intern summer|new york": "2026-12-01T11:14:24+00:00",
   "sig:micron technology|intern cmbu product management|san jose": "2026-11-19T18:43:49+00:00",
+  "sig:midwest bankcentre|summer internship program digital product management and analytics intern|st louis": "2026-12-08T07:53:36+00:00",
   "sig:mohawk industries|product management intern summer 2027 job details mohawk industries|calhoun": "2026-11-18T03:41:40+00:00",
   "sig:molex|molex product management internship 2027 aerospace defense solutions|georgetown": "2026-11-18T03:41:40+00:00",
   "sig:molex|product management intern|minneapolis": "2026-11-18T03:41:40+00:00",
@@ -546,6 +552,7 @@
   "sig:nvidia|product management mba intern genai data strategy summer 2027|us": "2026-11-22T03:17:19+00:00",
   "sig:nvidia|product management mba intern laptop summer 2027|santa clara": "2026-11-27T23:43:23+00:00",
   "sig:nvidia|product management mba intern laptop summer 2027|us": "2026-11-18T03:41:40+00:00",
+  "sig:nvidia|product management mba intern nemotron summer 2027|santa clara": "2026-12-08T07:53:36+00:00",
   "sig:nvidia|product management space compute mba intern summer 2027|santa clara": "2026-11-18T03:41:40+00:00",
   "sig:nvidia|product management space compute mba intern summer 2027|us": "2026-11-18T03:41:40+00:00",
   "sig:nvidia|product manager mba intern enterprise ai summer 2027|santa clara": "2026-11-18T03:41:40+00:00",
@@ -618,6 +625,7 @@
   "sig:teradata|ai studio product manager intern|san diego": "2026-11-20T07:55:49+00:00",
   "sig:teradata|product manager intern agentic developer platform|san diego": "2026-11-21T03:32:29+00:00",
   "sig:tesla|internship product manager residential energy engineering winter spring 2027|palo alto": "2026-11-23T04:03:19+00:00",
+  "sig:the church of jesus christ of latter day saints|product management intern|salt lake city": "2026-12-08T07:53:36+00:00",
   "sig:the peacock inn|for credit product management merchandising intern spring 2027|hamilton township": "2026-12-06T10:48:53+00:00",
   "sig:tiktok|ai agent product manager intern tiktok product infrastructure customer service platform 2027 summer|san jose": "2026-12-04T16:10:30+00:00",
   "sig:tiktok|ai product manager intern tiktok product social 2027 summer|san jose": "2026-11-18T03:41:40+00:00",
