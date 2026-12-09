@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 20,
-  "workday:NVIDIA": 12
+  "workday:Adobe": 21,
+  "workday:NVIDIA": 13
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -128,6 +128,7 @@
   "jobright:Danfoss:6b145a12b9ba3f5e952ff1b3": "2026-12-05T21:27:30+00:00",
   "jobright:Databricks:6a5908d763a8f619507bfd68": "2026-11-18T03:41:40+00:00",
   "jobright:Dell Technologies:6ae3830c77c09cb3bd4a696e": "2026-11-18T03:41:40+00:00",
+  "jobright:Delta Air Lines:6b188d349ba6f7c1231d674b": "2026-12-09T04:25:28+00:00",
   "jobright:DigiKey:6afca486d86c15318a38ccb3": "2026-11-18T03:41:40+00:00",
   "jobright:Digital Factory, Inc.:6b0f46a91878ab7c82034527": "2026-12-02T09:02:49+00:00",
   "jobright:Doble-Megger:6aff42bbb88323bd981bd54b": "2026-11-20T00:56:14+00:00",
@@ -248,6 +249,7 @@
   "jobright:PCB Piezotronics, Inc.:6afccd17d163750294926dac": "2026-11-18T03:41:40+00:00",
   "jobright:Panasonic Appliances Refrigeration Systems de M\u00e9xico S. A. de C. V.:6b183dc92577beec1bc14dd9": "2026-12-08T19:52:50+00:00",
   "jobright:Panasonic Energy Corporation of North America:6b18406ba54f2b9c74e65655": "2026-12-08T19:52:50+00:00",
+  "jobright:Panasonic North America:6b189e0c2577beec1bc18a4d": "2026-12-09T04:25:28+00:00",
   "jobright:Panduit:6b119e033e3468f6f3db8313": "2026-12-04T07:21:33+00:00",
   "jobright:ParetoHealth:6ae88d40a2a252e21942745b": "2026-11-24T01:46:23+00:00",
   "jobright:Pierce Manufacturing:6b0479e5a72582cade08ddf7": "2026-11-24T01:46:23+00:00",
@@ -262,6 +264,7 @@
   "jobright:Q2:6ad13fcd3d3a5aa909b390b2": "2026-11-25T23:24:44+00:00",
   "jobright:QuEra Computing Inc.:6b0774b220135524ca72ccff": "2026-11-26T05:14:23+00:00",
   "jobright:Qualcomm:6aad86ee6956574eac8b6403": "2026-11-23T14:26:56+00:00",
+  "jobright:RAVE Aerospace:6b186bb12577beec1bc16ece": "2026-12-09T04:25:28+00:00",
   "jobright:REGENT:6b122515085aa0770a932a04": "2026-12-04T07:21:33+00:00",
   "jobright:RF-SMART:6aa06212a2266b538d22ff5f": "2026-11-18T03:41:40+00:00",
   "jobright:ROCKWOOL Group:6ad120a5ae21edea94fd3e3c": "2026-11-27T15:37:58+00:00",
@@ -459,6 +462,7 @@
   "sig:danfoss|product management intern|minneapolis": "2026-12-05T21:27:30+00:00",
   "sig:databricks|product management intern summer 2027|bellevue": "2026-11-18T02:33:09+00:00",
   "sig:dell technologies|isg product management graduate internship|round rock": "2026-11-18T03:41:40+00:00",
+  "sig:delta air lines|co op operations customer center occ product management summer 2027|atlanta": "2026-12-09T04:25:28+00:00",
   "sig:digikey|product management supplier development intern|thief river falls": "2026-11-18T03:41:40+00:00",
   "sig:digital factory inc|product manager internship|chicago": "2026-12-02T09:02:49+00:00",
   "sig:doble megger|product manager intern|dallas": "2026-11-20T00:56:14+00:00",
@@ -577,6 +581,7 @@
   "sig:palantir|year at palantir forward deployed software engineer internship usg|washington": "2026-11-18T02:33:09+00:00",
   "sig:panasonic appliances refrigeration systems de m xico s a de c v|product management intern device solutions|newark": "2026-12-08T19:52:50+00:00",
   "sig:panasonic energy corporation of north america|product management intern device solutions|newark": "2026-12-08T19:52:50+00:00",
+  "sig:panasonic north america|product management intern device solutions|newark": "2026-12-09T04:25:28+00:00",
   "sig:panduit|product management intern|tinley park": "2026-12-04T07:21:33+00:00",
   "sig:paretohealth|product manager summer intern|philadelphia": "2026-11-24T01:46:23+00:00",
   "sig:pcb piezotronics inc|product management sales intern|depew": "2026-11-18T03:41:40+00:00",
@@ -591,6 +596,7 @@
   "sig:qualcomm|product management internship summer 2027|san diego": "2026-11-23T14:26:56+00:00",
   "sig:quera computing inc|internship technical product management|boston": "2026-11-26T05:14:23+00:00",
   "sig:ralph lauren|women s polo sweaters product management intern|new york": "2026-11-20T22:47:52+00:00",
+  "sig:rave aerospace|intern product management|brea": "2026-12-09T04:25:28+00:00",
   "sig:regent|product strategy intern|north kingstown": "2026-12-04T07:21:33+00:00",
   "sig:residex|product management intern|austin": "2026-11-21T18:15:00+00:00",
   "sig:rf smart|product strategy intern summer 2027|jacksonville": "2026-11-18T03:41:40+00:00",
