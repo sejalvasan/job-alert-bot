@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 21,
-  "workday:NVIDIA": 13
+  "workday:Adobe": 22,
+  "workday:NVIDIA": 14
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,7 +52,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-08",
+ "last_heartbeat": "2026-12-09",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -584,6 +584,7 @@
   "sig:panasonic north america|product management intern device solutions|newark": "2026-12-09T04:25:28+00:00",
   "sig:panduit|product management intern|tinley park": "2026-12-04T07:21:33+00:00",
   "sig:paretohealth|product manager summer intern|philadelphia": "2026-11-24T01:46:23+00:00",
+  "sig:pcb piezotronics inc|product management intern|depew": "2026-11-18T03:41:40+00:00",
   "sig:pcb piezotronics inc|product management sales intern|depew": "2026-11-18T03:41:40+00:00",
   "sig:pierce manufacturing|product intern summer 2027|new hudson": "2026-11-24T01:46:23+00:00",
   "sig:podium|product intern|lehi": "2026-12-02T09:02:49+00:00",
