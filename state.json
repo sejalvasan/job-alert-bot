@@ -1,9 +1,11 @@
 {
  "error_detail": {
+  "workday:Adobe": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:NVIDIA": 24
+  "workday:Adobe": 1,
+  "workday:NVIDIA": 25
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -50,7 +52,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-14",
+ "last_heartbeat": "2026-12-16",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -109,6 +111,7 @@
   "jobright:ByteDance:6b0c39a44f5bb7ef3fe18242": "2026-11-29T18:53:47+00:00",
   "jobright:ByteDance:6b112b677b95ec2d6bf97a05": "2026-12-03T11:21:24+00:00",
   "jobright:ByteDance:6b1fe40ca3e8a71b2c7ddc33": "2026-12-14T16:40:07+00:00",
+  "jobright:ByteDance:6b22870d714c4b0694cec225": "2026-12-16T17:27:55+00:00",
   "jobright:C3 AI:6abffe48372c01f6cd72a001": "2026-11-18T03:41:40+00:00",
   "jobright:C3 AI:6ac0006d372c01f6cd72a0cf": "2026-11-28T13:55:09+00:00",
   "jobright:CIRCOR International, Inc.:6ab57e57d85922de20ce15a6": "2026-11-29T18:53:47+00:00",
@@ -218,6 +221,7 @@
   "jobright:ICE:6b20142a5db7d5b78193a4dc": "2026-12-16T06:27:51+00:00",
   "jobright:ICE:6b2016c8e8907145b65b4ef9": "2026-12-15T13:00:18+00:00",
   "jobright:IDMe:6aa013ea3b5aa83237b06cbf": "2026-11-18T12:13:04+00:00",
+  "jobright:IEEE:6b22ad091088b4cc18e422c6": "2026-12-16T17:27:55+00:00",
   "jobright:Illumio:6b04cdfe7fd2e33bde0979f5": "2026-11-24T01:46:23+00:00",
   "jobright:Illumio:6b04d06858147eafa2996755": "2026-11-24T11:39:23+00:00",
   "jobright:Illumio:6b04d17e7fd2e33bde097b0c": "2026-11-24T11:39:23+00:00",
@@ -596,6 +600,7 @@
   "sig:ice|summer internship program 2027 product management intern|atlanta": "2026-12-03T11:21:24+00:00",
   "sig:ice|summer internship program 2027 product strategy intern|jacksonville": "2026-11-18T03:41:40+00:00",
   "sig:idme|summer intern 2027 product intern|mountain view": "2026-11-18T12:13:04+00:00",
+  "sig:ieee|summer intern product management|piscataway": "2026-12-16T17:27:55+00:00",
   "sig:iheartmedia|digital product management intern|new york": "2026-12-05T04:25:07+00:00",
   "sig:illumio|product management intern solution economics|sunnyvale": "2026-11-24T01:46:23+00:00",
   "sig:illumio|product manager intern|sunnyvale": "2026-11-24T11:39:23+00:00",
