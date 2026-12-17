@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 3,
-  "workday:NVIDIA": 27
+  "workday:Adobe": 4,
+  "workday:NVIDIA": 28
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -350,6 +350,8 @@
   "jobright:ServiceNow:6af7b2c8d0eefb7d11b8f055": "2026-11-18T03:41:40+00:00",
   "jobright:ServiceNow:6afb4d987d1820d918c28b00": "2026-11-18T03:41:40+00:00",
   "jobright:ServiceNow:6b121dc2cb4e76ecee63e2f1": "2026-12-04T07:21:33+00:00",
+  "jobright:ServiceNow:6b236265e1324869ae9f9cf2": "2026-12-17T10:14:31+00:00",
+  "jobright:ServiceNow:6b2364e5426e365208320b62": "2026-12-17T10:14:31+00:00",
   "jobright:Shaw Industries:6aff671397dcc4fc8dcabc50": "2026-11-20T00:56:14+00:00",
   "jobright:Shure:6a989df011f73b6462c8fad5": "2026-11-28T21:27:58+00:00",
   "jobright:Shure:6a995d758a8b765bc55f2aaf": "2026-11-29T02:26:11+00:00",
@@ -729,6 +731,7 @@
   "sig:seaman corporation|product management pricing intern|wooster": "2026-12-10T07:35:40+00:00",
   "sig:secu|intern product strategy business intelligence analyst|north carolina": "2026-11-24T01:46:23+00:00",
   "sig:servicenow|inbound product manager masters summer 2027|san diego": "2026-11-18T03:41:40+00:00",
+  "sig:servicenow|intern associate inbound product manager|santa clara": "2026-12-17T10:14:31+00:00",
   "sig:servicenow|sr inbound product manager intern mba summer 2027|san diego": "2026-11-18T03:41:40+00:00",
   "sig:servicenow|sr outbound product manager intern mba summer 2027|san diego": "2026-11-18T03:41:40+00:00",
   "sig:shaw industries|hard surface product intern|dalton": "2026-11-20T00:56:14+00:00",
