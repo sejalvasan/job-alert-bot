@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 5,
-  "workday:NVIDIA": 29
+  "workday:Adobe": 6,
+  "workday:NVIDIA": 30
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -166,6 +166,7 @@
   "jobright:Docusign:6b0736f6fbcb892eea5e16f6": "2026-11-25T23:24:44+00:00",
   "jobright:Docusign:6b07437b6c5083822fdc83ac": "2026-11-25T23:24:44+00:00",
   "jobright:Docusign:6b0e2dd94029c9324c3de150": "2026-12-01T11:14:24+00:00",
+  "jobright:Docusign:6b1a1b7282dc2339512e32fe": "2026-12-17T20:44:43+00:00",
   "jobright:Dorman Products:6ad1767118608b6f36f8437f": "2026-11-28T13:55:09+00:00",
   "jobright:Dorman Products:6af5b849323c531f31e2c433": "2026-11-28T13:55:09+00:00",
   "jobright:Dorman Products:6af85fb434e2d29dcb754963": "2026-11-28T13:55:09+00:00",
