@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 4,
-  "workday:NVIDIA": 28
+  "workday:Adobe": 5,
+  "workday:NVIDIA": 29
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,12 +52,13 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-16",
+ "last_heartbeat": "2026-12-17",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10530151": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10537736": "2026-11-18T02:33:09+00:00",
+  "amazon:Amazon:10589099": "2026-12-17T16:37:22+00:00",
   "ashby:Snowflake:322b82f6-4b18-4f86-ae34-007f55c4bdbf": "2026-11-25T04:30:30+00:00",
   "greenhouse:Coinbase:8168322": "2026-11-18T02:33:09+00:00",
   "greenhouse:Coinbase:8175510": "2026-11-18T02:33:09+00:00",
@@ -496,6 +497,7 @@
   "sig:allied solutions llc|product management intern risk management|saint paul": "2026-11-28T21:27:58+00:00",
   "sig:amazon|2027 amazon leadership accelerator ala product manager internship|seattle": "2026-11-18T03:41:40+00:00",
   "sig:amazon|product manager technical pmt intern summer 2027|seattle": "2026-11-18T02:33:09+00:00",
+  "sig:amazon|technical program manager intern 2027|seattle": "2026-12-17T16:37:22+00:00",
   "sig:american modern insurance group|long term product internship|cincinnati": "2026-12-01T11:14:24+00:00",
   "sig:amplify|summer 2027 product management intern|united states": "2026-12-02T09:02:49+00:00",
   "sig:apexanalytix|product management devops intern summer 2027|greensboro": "2026-11-18T03:41:40+00:00",
