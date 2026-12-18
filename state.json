@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 10,
-  "workday:NVIDIA": 34
+  "workday:Adobe": 11,
+  "workday:NVIDIA": 35
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -259,6 +259,7 @@
   "jobright:MechSpire:6b08149003dd5bd15ba461ce": "2026-11-26T15:19:53+00:00",
   "jobright:Mechvanta Engineering:6b002d9246419e65476b2acf": "2026-11-20T16:31:12+00:00",
   "jobright:Medline:6adf948f5dc7953215a4078c": "2026-11-26T15:19:53+00:00",
+  "jobright:Medline:6b256121b389ac6326ac02fc": "2026-12-18T20:13:24+00:00",
   "jobright:Method:6b009f790f536e0ba7275a35": "2026-11-20T22:47:52+00:00",
   "jobright:Metropolitan Transportation Authority:6adb71b69e3e874dbfb9fdf3": "2026-11-18T03:41:40+00:00",
   "jobright:Metropolitan Transportation Authority:6b0e013f2899ca384738c5fc": "2026-12-01T11:14:24+00:00",
@@ -658,6 +659,7 @@
   "sig:mechspire|development product management internship|east aurora": "2026-11-26T15:19:53+00:00",
   "sig:mechspire|development product management intern|east aurora": "2026-11-26T15:19:53+00:00",
   "sig:mechvanta engineering|development product management intern|east aurora": "2026-11-20T16:31:12+00:00",
+  "sig:medline|mba intern product management summer 2027|northfield": "2026-12-18T20:13:24+00:00",
   "sig:medline|product management intern summer 2027|northfield": "2026-11-26T15:19:53+00:00",
   "sig:method|residency internship program product management|charlotte": "2026-11-20T22:47:52+00:00",
   "sig:metropolitan transportation authority|data analytics product management emerging talent intern spring|new york": "2026-11-18T03:41:40+00:00",
