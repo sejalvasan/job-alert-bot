@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 11,
-  "workday:NVIDIA": 35
+  "workday:Adobe": 12,
+  "workday:NVIDIA": 36
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -185,6 +185,7 @@
   "jobright:Enterprise Mobility:6b0dd7e139539c788e6dc7cd": "2026-11-30T22:45:44+00:00",
   "jobright:Enterprise:6b0e174f0b5cbee9a01eccfd": "2026-12-01T11:14:24+00:00",
   "jobright:Epic Games:6abbf6ed7119e56191cea605": "2026-11-18T03:41:40+00:00",
+  "jobright:Eulerity:6b25966314df4cb6e63c59f3": "2026-12-18T23:43:08+00:00",
   "jobright:Fanatics:6af9ae589501ee962015ef02": "2026-11-18T03:41:40+00:00",
   "jobright:Fanatics:6af9ae59a68705504beba39f": "2026-11-18T03:41:40+00:00",
   "jobright:Fanatics:6af9ae5df015f35e7418dc15": "2026-11-18T03:41:40+00:00",
@@ -333,6 +334,11 @@
   "jobright:Rockwell Automation:6b1347668871bada0e2815af": "2026-12-05T04:25:07+00:00",
   "jobright:Rubrik:6af37386f6053e296fc7caac": "2026-11-25T04:30:30+00:00",
   "jobright:Rubrik:6b05e5113e56157448ed18e7": "2026-11-25T04:30:30+00:00",
+  "jobright:Rubrik:6b258050b389ac6326ac168b": "2026-12-18T23:43:08+00:00",
+  "jobright:Rubrik:6b25850214df4cb6e63c5237": "2026-12-18T23:43:08+00:00",
+  "jobright:Rubrik:6b25942d14df4cb6e63c592e": "2026-12-18T23:43:08+00:00",
+  "jobright:Rubrik:6b2594378c05d77f41266253": "2026-12-18T23:43:08+00:00",
+  "jobright:Rubrik:6b25a38bb389ac6326ac27d7": "2026-12-18T23:43:08+00:00",
   "jobright:S&T Bank:6b0d937a4ecd54c2a7ec8aef": "2026-11-30T22:45:44+00:00",
   "jobright:SAS:6af8a5564ddfc50167b98c71": "2026-11-18T03:41:40+00:00",
   "jobright:SAS:6af8ad995c0a9086f36133b2": "2026-11-18T03:41:40+00:00",
@@ -595,6 +601,7 @@
   "sig:enterprise mobility|product management internship summer 2027|st louis": "2026-11-30T22:45:44+00:00",
   "sig:enterprise|product management internship summer 2027|st louis": "2026-12-01T11:14:24+00:00",
   "sig:epic games|product management intern|cary": "2026-11-18T03:41:40+00:00",
+  "sig:eulerity|ai first product manager intern|new york": "2026-12-18T23:43:08+00:00",
   "sig:fanatics|summer 2027 internship product intern|coppell": "2026-11-18T03:41:40+00:00",
   "sig:fanatics|summer 2027 internship product intern|new york": "2026-11-18T03:41:40+00:00",
   "sig:fanatics|summer 2027 internship product management intern card tech|new york": "2026-11-24T21:30:04+00:00",
@@ -736,8 +743,13 @@
   "sig:robonexis|blu product operations intern|new york": "2026-11-22T18:38:35+00:00",
   "sig:rockwell automation|intern product management digital|mequon": "2026-12-05T04:25:07+00:00",
   "sig:rockwool group|associate product mgmt intern 1 year duration full time in chicago il|chicago": "2026-11-27T15:37:58+00:00",
+  "sig:rubrik|product management intern identity resilience summer 2027|palo alto": "2026-12-18T23:43:08+00:00",
   "sig:rubrik|product management intern msp winter 2027|palo alto": "2026-11-25T04:30:30+00:00",
   "sig:rubrik|product management intern rcv summer 2027|palo alto": "2026-11-25T04:30:30+00:00",
+  "sig:rubrik|product management operations intern mba summer 2027|palo alto": "2026-12-18T23:43:08+00:00",
+  "sig:rubrik|product management operations intern mba|palo alto": "2026-12-18T23:43:08+00:00",
+  "sig:rubrik|product management strategy intern mba summer 2027|palo alto": "2026-12-18T23:43:08+00:00",
+  "sig:rubrik|product management strategy intern mba|palo alto": "2026-12-18T23:43:08+00:00",
   "sig:s t bank|intern systems product management|united states": "2026-11-30T22:45:44+00:00",
   "sig:sagesure|software product management intern|chicago": "2026-11-21T23:19:32+00:00",
   "sig:sage|technical product manager intern atlanta|atlanta": "2026-12-14T16:40:07+00:00",
