@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 7,
-  "workday:NVIDIA": 31
+  "workday:Adobe": 8,
+  "workday:NVIDIA": 32
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -65,6 +65,7 @@
   "greenhouse:Databricks:6883068002": "2026-11-18T02:33:09+00:00",
   "greenhouse:Databricks:8863328002": "2026-11-18T02:33:09+00:00",
   "greenhouse:Pinterest:8443069": "2026-12-12T07:51:51+00:00",
+  "greenhouse:Roblox:8347779": "2026-12-18T03:05:10+00:00",
   "jobright:3M:6b245e6bd32cd76f641e828c": "2026-12-17T23:54:42+00:00",
   "jobright:Addepar:6afb151c04af1c9f075c3b01": "2026-11-18T03:41:40+00:00",
   "jobright:Addepar:6afb51057f9ead6668ea0d9a": "2026-11-18T03:41:40+00:00",
@@ -474,6 +475,7 @@
   "jobright:ai.moms\u2122:6b13644cde6c72603b5120ed": "2026-12-05T04:25:07+00:00",
   "jobright:ai.moms\u2122:6b180305f28a70c909494bea": "2026-12-08T19:52:50+00:00",
   "jobright:ai.moms\u2122:6b232cac1088b4cc18e47bc3": "2026-12-17T03:25:52+00:00",
+  "jobright:ai.moms\u2122:6b2484c779cb96bfd8bf3ba9": "2026-12-18T03:05:10+00:00",
   "jobright:apexanalytix:6af4764e3a9a26aee709d650": "2026-12-04T07:21:33+00:00",
   "jobright:apexanalytix:6afcc6712ac165125e4cc701": "2026-11-18T03:41:40+00:00",
   "jobright:de Anda Capital:6b244cd74f423626a864e32c": "2026-12-17T23:54:42+00:00",
@@ -725,6 +727,7 @@
   "sig:residex|product management intern|austin": "2026-11-21T18:15:00+00:00",
   "sig:rf smart|product strategy intern summer 2027|jacksonville": "2026-11-18T03:41:40+00:00",
   "sig:rivian|technical product management intern product management product development spring 2027 co op|palo alto": "2026-11-19T01:58:37+00:00",
+  "sig:roblox|2027 analytics data product intern|san mateo": "2026-12-18T03:05:10+00:00",
   "sig:robonexis|blu product operations intern|new york": "2026-11-22T18:38:35+00:00",
   "sig:rockwell automation|intern product management digital|mequon": "2026-12-05T04:25:07+00:00",
   "sig:rockwool group|associate product mgmt intern 1 year duration full time in chicago il|chicago": "2026-11-27T15:37:58+00:00",
