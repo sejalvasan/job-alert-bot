@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 13,
-  "workday:NVIDIA": 37
+  "workday:Adobe": 14,
+  "workday:NVIDIA": 38
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -340,6 +340,7 @@
   "jobright:Rubrik:6b25942d14df4cb6e63c592e": "2026-12-18T23:43:08+00:00",
   "jobright:Rubrik:6b2594378c05d77f41266253": "2026-12-18T23:43:08+00:00",
   "jobright:Rubrik:6b25a38bb389ac6326ac27d7": "2026-12-18T23:43:08+00:00",
+  "jobright:Rubrik:6b25e8c7095adb918528885c": "2026-12-19T08:38:37+00:00",
   "jobright:S&T Bank:6b0d937a4ecd54c2a7ec8aef": "2026-11-30T22:45:44+00:00",
   "jobright:SAS:6af8a5564ddfc50167b98c71": "2026-11-18T03:41:40+00:00",
   "jobright:SAS:6af8ad995c0a9086f36133b2": "2026-11-18T03:41:40+00:00",
@@ -747,6 +748,7 @@
   "sig:rockwell automation|intern product management digital|mequon": "2026-12-05T04:25:07+00:00",
   "sig:rockwool group|associate product mgmt intern 1 year duration full time in chicago il|chicago": "2026-11-27T15:37:58+00:00",
   "sig:rubrik|product management intern identity resilience summer 2027|palo alto": "2026-12-18T23:43:08+00:00",
+  "sig:rubrik|product management intern identity resilience|palo alto": "2026-12-19T08:38:37+00:00",
   "sig:rubrik|product management intern msp winter 2027|palo alto": "2026-11-25T04:30:30+00:00",
   "sig:rubrik|product management intern rcv summer 2027|palo alto": "2026-11-25T04:30:30+00:00",
   "sig:rubrik|product management operations intern mba summer 2027|palo alto": "2026-12-18T23:43:08+00:00",
