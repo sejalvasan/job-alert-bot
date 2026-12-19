@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 12,
-  "workday:NVIDIA": 36
+  "workday:Adobe": 13,
+  "workday:NVIDIA": 37
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -297,6 +297,7 @@
   "jobright:Optimum:6b1a026d4be7f62abc4986b0": "2026-12-10T07:35:40+00:00",
   "jobright:Optimum:6b1a026d4be7f62abc4986b1": "2026-12-10T07:35:40+00:00",
   "jobright:Optimum:6b1a7a0c5eb9f35750a95dc9": "2026-12-11T00:36:10+00:00",
+  "jobright:OpusClip:6b25ba3b6b78cb6383707ae3": "2026-12-19T02:42:10+00:00",
   "jobright:Oscar Health:6b21a9773313803f2057fe24": "2026-12-16T06:27:51+00:00",
   "jobright:Oshkosh Corporation:6b0460e521f0a1e0c849a5b6": "2026-11-24T01:46:23+00:00",
   "jobright:PCB Piezotronics, Inc.:6afccd17d163750294926dac": "2026-11-18T03:41:40+00:00",
@@ -357,6 +358,7 @@
   "jobright:Samsung Semiconductor:6afbd05007bef169f5ffdf09": "2026-11-18T03:41:40+00:00",
   "jobright:Samsung Semiconductor:6b0083df3a9a0230ab027f03": "2026-11-20T22:47:52+00:00",
   "jobright:Samsung Semiconductor:6b2166d2232bf49fe2e7107f": "2026-12-16T06:27:51+00:00",
+  "jobright:Santander:6b25bd94b389ac6326ac370f": "2026-12-19T02:42:10+00:00",
   "jobright:Seaman Corporation:6b1a0e8d75b6738bbb62d24a": "2026-12-10T07:35:40+00:00",
   "jobright:ServiceNow:6af795743ba46d7b6c1686e2": "2026-11-18T03:41:40+00:00",
   "jobright:ServiceNow:6af795788242286400646f8c": "2026-11-18T03:41:40+00:00",
@@ -701,6 +703,7 @@
   "sig:optimum|intern mobile device product management|long island city": "2026-12-11T00:36:10+00:00",
   "sig:optimum|intern product management b2b broadband services|long island city": "2026-12-10T07:35:40+00:00",
   "sig:optimum|intern product management customer management app|bethpage": "2026-12-10T07:35:40+00:00",
+  "sig:opusclip|product manager intern|mountain view": "2026-12-19T02:42:10+00:00",
   "sig:oscar health|technical product manager intern|new york": "2026-12-16T06:27:51+00:00",
   "sig:oshkosh corporation|product intern summer 2027|new hudson": "2026-11-24T01:46:23+00:00",
   "sig:palantir|forward deployed software engineer internship commercial|chicago": "2026-11-18T02:33:09+00:00",
@@ -760,6 +763,7 @@
   "sig:samsung semiconductor|product management intern|plano": "2026-12-16T06:27:51+00:00",
   "sig:samsung semiconductor|product management tools and automation intern|plano": "2026-11-20T22:47:52+00:00",
   "sig:samsung semiconductor|technical product management intern d2c shopping experiences mobile consumer electronics|mountain view": "2026-11-18T03:41:40+00:00",
+  "sig:santander|2027 digital product management transformation summer intern|new york": "2026-12-19T02:42:10+00:00",
   "sig:sas|summer 2027 iot product strategy intern master s|cary": "2026-11-18T03:41:40+00:00",
   "sig:seaman corporation|product management pricing intern|wooster": "2026-12-10T07:35:40+00:00",
   "sig:secu|intern product strategy business intelligence analyst|north carolina": "2026-11-24T01:46:23+00:00",
