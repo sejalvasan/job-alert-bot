@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 16,
-  "workday:NVIDIA": 40
+  "workday:Adobe": 17,
+  "workday:NVIDIA": 41
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -222,6 +222,7 @@
   "jobright:Honeywell Technologies:6aee3773caf8e660b87dd31b": "2026-11-28T21:27:58+00:00",
   "jobright:Honeywell Technologies:6b11bf423e3468f6f3dbab94": "2026-12-04T07:21:33+00:00",
   "jobright:Honeywell Technologies:6b11cff5ceef8eadd2d6fedf": "2026-12-04T07:21:33+00:00",
+  "jobright:Honeywell Technologies:6b26be3e6b78cb638370a6bb": "2026-12-19T21:43:43+00:00",
   "jobright:IBM:6a9e341e75edfa11b47108b8": "2026-11-26T23:54:35+00:00",
   "jobright:IBM:6a9e3424a7ba386c5d67105e": "2026-11-27T23:43:23+00:00",
   "jobright:IBM:6ac7cb81fe8f33a85d4fd32d": "2026-11-21T18:15:00+00:00",
@@ -449,6 +450,7 @@
   "jobright:Trimble Inc.:6b1137a3277b2b5c22f4b5cc": "2026-12-03T11:21:24+00:00",
   "jobright:Trimble Inc.:6b22f76f1088b4cc18e45dee": "2026-12-16T23:29:19+00:00",
   "jobright:Trimble Inc.:6b2440ab4f423626a864d9b3": "2026-12-17T23:54:42+00:00",
+  "jobright:Turtle Line:6b26d44e8adab3bec560eacf": "2026-12-19T21:43:43+00:00",
   "jobright:Twelve:6b1b2e591cfd1407e7fe13ba": "2026-12-11T15:42:49+00:00",
   "jobright:Twelve:6b1b6c57e958dcd034889d3f": "2026-12-11T15:42:49+00:00",
   "jobright:U.S. News & World Report:6af78f11c7349029d70970bf": "2026-11-18T03:41:40+00:00",
@@ -842,6 +844,7 @@
   "sig:travelpro products inc|design product management intern|boca raton": "2026-11-18T03:41:40+00:00",
   "sig:trimble inc|product management intern|westminster": "2026-12-02T09:02:49+00:00",
   "sig:trimble inc|software product manager summer 2027|westminster": "2026-12-16T23:29:19+00:00",
+  "sig:turtle line|product management intern|mequon": "2026-12-19T21:43:43+00:00",
   "sig:twelve|product intern retail kitting|brooklyn": "2026-12-11T15:42:49+00:00",
   "sig:u s news world report|yearlong product intern health providers dc or ny|washington": "2026-11-18T03:41:40+00:00",
   "sig:uber|2027 product management intern us|san francisco": "2026-11-18T03:41:40+00:00",
