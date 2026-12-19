@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 14,
-  "workday:NVIDIA": 38
+  "workday:Adobe": 15,
+  "workday:NVIDIA": 39
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,7 +52,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-18",
+ "last_heartbeat": "2026-12-19",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -464,6 +464,7 @@
   "jobright:Vanguard:6b2433cf4f423626a864d4e7": "2026-12-17T23:54:42+00:00",
   "jobright:Veradigm\u00ae:6b0f3a851878ab7c82033f4e": "2026-12-02T09:02:49+00:00",
   "jobright:Vertiv:6a7ca006d77e8156a8e3301a": "2026-11-28T21:27:58+00:00",
+  "jobright:Vertiv:6a7ca02983621355407aaa90": "2026-12-19T14:36:42+00:00",
   "jobright:Vertiv:6a7ce29dd77e8156a8e34d95": "2026-11-28T21:27:58+00:00",
   "jobright:Vertiv:6a8cb5a225fc4e7ae3dba124": "2026-11-18T03:41:40+00:00",
   "jobright:Vertiv:6a8dc2e5cc0cf27068524f37": "2026-11-20T16:31:12+00:00",
