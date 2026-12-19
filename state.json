@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 15,
-  "workday:NVIDIA": 39
+  "workday:Adobe": 16,
+  "workday:NVIDIA": 40
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -99,6 +99,7 @@
   "jobright:Badger Meter:6af2034d0cb834dad9322115": "2026-12-02T09:02:49+00:00",
   "jobright:Beckman Coulter Life Sciences:6b1adb8d5eb9f35750a97ba2": "2026-12-11T00:36:10+00:00",
   "jobright:BetaNXT:6b09a5bf62c6023db30220e2": "2026-11-27T23:43:23+00:00",
+  "jobright:BetaNXT:6b126c69ceef8eadd2d749da": "2026-12-19T18:45:50+00:00",
   "jobright:Blackhawk Network:6a95b6b44c22023a079354f5": "2026-11-26T23:54:35+00:00",
   "jobright:Blackhawk Network:6a95b6b69fcec5442372ea03": "2026-11-26T23:54:35+00:00",
   "jobright:Blackhawk Network:6ad5bff154bbabbab06eee09": "2026-11-28T04:58:55+00:00",
