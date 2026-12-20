@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 1,
-  "workday:NVIDIA": 46
+  "workday:Adobe": 2,
+  "workday:NVIDIA": 47
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -248,6 +248,7 @@
   "jobright:Iridium:6b219a43232bf49fe2e73a62": "2026-12-16T06:27:51+00:00",
   "jobright:Jewelers Mutual Group:6ac7e40cfcdafb60c6a46795": "2026-11-20T16:31:12+00:00",
   "jobright:KEEN:6aea0d9f440b469a1c0a9d72": "2026-11-25T23:24:44+00:00",
+  "jobright:Kimray, Inc:6b284089b389ac6326ac9420": "2026-12-20T22:45:08+00:00",
   "jobright:Koch Engineered Solutions:6afbdba607bef169f5ffe441": "2026-11-18T03:41:40+00:00",
   "jobright:Koch:6adeacb30a4cc7090f97c429": "2026-11-18T03:41:40+00:00",
   "jobright:L3Harris Technologies:6af8232142ae65e2c8f3b187": "2026-11-18T03:41:40+00:00",
@@ -664,6 +665,7 @@
   "sig:iridium|product management internship summer 2027|mclean": "2026-12-16T06:27:51+00:00",
   "sig:jewelers mutual group|product intern summer of 2027|neenah": "2026-11-20T16:31:12+00:00",
   "sig:keen|ai product management intern|portland": "2026-11-25T23:24:44+00:00",
+  "sig:kimray inc|product management intern|oklahoma city": "2026-12-20T22:45:08+00:00",
   "sig:koch engineered solutions|molex product management internship 2027 aerospace defense solutions|georgetown": "2026-11-18T03:41:40+00:00",
   "sig:koch|product management intern|minneapolis": "2026-11-18T03:41:40+00:00",
   "sig:l3harris technologies|product management intern lynchburg va|lynchburg": "2026-11-18T03:41:40+00:00",
