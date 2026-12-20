@@ -1,9 +1,11 @@
 {
  "error_detail": {
+  "workday:Adobe": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:NVIDIA": 45
+  "workday:Adobe": 1,
+  "workday:NVIDIA": 46
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -171,6 +173,7 @@
   "jobright:Docusign:6b1a1b7282dc2339512e32fe": "2026-12-17T20:44:43+00:00",
   "jobright:Docusign:6b1b5c2f8a4d453428b01b74": "2026-12-17T23:54:42+00:00",
   "jobright:Dorman Products:6ad1767118608b6f36f8437f": "2026-11-28T13:55:09+00:00",
+  "jobright:Dorman Products:6af5b847f10ae27369e1317b": "2026-12-20T19:36:28+00:00",
   "jobright:Dorman Products:6af5b849323c531f31e2c433": "2026-11-28T13:55:09+00:00",
   "jobright:Dorman Products:6af85fb434e2d29dcb754963": "2026-11-28T13:55:09+00:00",
   "jobright:Dorman Products:6af85fce4ddfc50167b975e8": "2026-11-28T13:55:09+00:00",
