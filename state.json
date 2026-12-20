@@ -1,11 +1,9 @@
 {
  "error_detail": {
-  "workday:Adobe": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s",
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 20,
-  "workday:NVIDIA": 44
+  "workday:NVIDIA": 45
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,7 +50,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-19",
+ "last_heartbeat": "2026-12-20",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -176,6 +174,7 @@
   "jobright:Dorman Products:6af5b849323c531f31e2c433": "2026-11-28T13:55:09+00:00",
   "jobright:Dorman Products:6af85fb434e2d29dcb754963": "2026-11-28T13:55:09+00:00",
   "jobright:Dorman Products:6af85fce4ddfc50167b975e8": "2026-11-28T13:55:09+00:00",
+  "jobright:Dorman Products:6b0f3662e67c242f7793fae5": "2026-12-20T15:44:50+00:00",
   "jobright:DrewFeig:6b0fb39f7f9bce3d56c5bee4": "2026-12-02T09:02:49+00:00",
   "jobright:Duolingo:6aed9e82c7498922fe0c37d4": "2026-11-18T03:41:40+00:00",
   "jobright:DwyerOmega:6af1cd7a8cbcfef4a59d5ace": "2026-12-03T11:21:24+00:00",
@@ -410,6 +409,7 @@
   "jobright:The Walt Disney Company:6b1c976c2e69ff207dfbc43e": "2026-12-12T07:51:51+00:00",
   "jobright:TikTok:6a30da6443732c05812e3f5e": "2026-11-18T03:41:40+00:00",
   "jobright:TikTok:6a651cf58d53603449607947": "2026-11-18T03:41:40+00:00",
+  "jobright:TikTok:6a7284f8e2b7476e7b213b46": "2026-12-20T15:44:50+00:00",
   "jobright:TikTok:6a73f26532ebbc14ffb516df": "2026-12-04T16:10:30+00:00",
   "jobright:TikTok:6a73f27132ebbc14ffb516e4": "2026-12-04T07:21:33+00:00",
   "jobright:TikTok:6a765d6267a1ad0bc53ca0d3": "2026-12-04T16:10:30+00:00",
@@ -441,6 +441,9 @@
   "jobright:TikTok:6b1259f816fb26a9adf307d4": "2026-12-04T16:10:30+00:00",
   "jobright:TikTok:6b134e6c19a2251d9057ca5c": "2026-12-05T04:25:07+00:00",
   "jobright:TikTok:6b134e8119a2251d9057ca6a": "2026-12-05T04:25:07+00:00",
+  "jobright:TikTok:6b27ca198c05d77f4126c071": "2026-12-20T15:44:50+00:00",
+  "jobright:TikTok:6b27ca1bb389ac6326ac7c62": "2026-12-20T15:44:50+00:00",
+  "jobright:TikTok:6b27cb568adab3bec5610487": "2026-12-20T15:44:50+00:00",
   "jobright:Total Quality Logistics:6b07295ffbcb892eea5e0d25": "2026-11-25T23:24:44+00:00",
   "jobright:Total Quality Logistics:6b07457c20135524ca72b5b3": "2026-11-25T23:24:44+00:00",
   "jobright:Travelpro Products, Inc.:6acfc83778d51ae69ce0814b": "2026-11-18T03:41:40+00:00",
@@ -809,6 +812,7 @@
   "sig:the walt disney company|product management intern summer 2027 disney experiences orlando florida celebration florida dec 11 2026|orlando": "2026-12-12T07:51:51+00:00",
   "sig:the walt disney company|technical product management intern summer 2027 disney experiences orlando florida dec 12 2026|orlando": "2026-12-12T07:51:51+00:00",
   "sig:tiktok|ai agent product manager intern tiktok product infrastructure customer service platform 2027 summer|san jose": "2026-12-04T16:10:30+00:00",
+  "sig:tiktok|ai product manager intern tiktok product openplatform 2027 start|san jose": "2026-12-20T15:44:50+00:00",
   "sig:tiktok|ai product manager intern tiktok product social 2027 summer|san jose": "2026-11-18T03:41:40+00:00",
   "sig:tiktok|ai product operations intern tiktok platform responsibility teen experiences 2027 summer|san jose": "2026-12-04T16:10:30+00:00",
   "sig:tiktok|ai product operations project intern tiktok platform responsibility teen experience 2027 start|san jose": "2026-12-04T07:21:33+00:00",
@@ -835,6 +839,8 @@
   "sig:tiktok|product operations intern tiktok shop apps and api 2027 summer|seattle": "2026-12-04T16:10:30+00:00",
   "sig:tiktok|product operations project intern search model data 2027 start project intern tiktok ai data service and operations 2027 start|san francisco": "2026-12-05T04:25:07+00:00",
   "sig:tiktok|product operations project intern search model data 2027 start project intern tiktok ai data service and operations 2027 start|san jose": "2026-12-05T04:25:07+00:00",
+  "sig:tiktok|product operations project intern tiktok ai data service and operations 2027 start|san francisco": "2026-12-20T15:44:50+00:00",
+  "sig:tiktok|product operations project intern tiktok ai data service and operations 2027 start|san jose": "2026-12-20T15:44:50+00:00",
   "sig:tiktok|product operations project intern tiktok platform responsibility teen experiences 2026 start|san jose": "2026-11-18T12:13:04+00:00",
   "sig:tiktok|product strategy and operations project intern pgc 2026 start|los angeles": "2026-11-19T18:43:49+00:00",
   "sig:tiktok|recommendation product manager intern tiktok product content ecosystem 2027 summer|san jose": "2026-12-04T16:10:30+00:00",
