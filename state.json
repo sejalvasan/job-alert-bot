@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 5,
-  "workday:NVIDIA": 50
+  "workday:Adobe": 6,
+  "workday:NVIDIA": 51
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -216,6 +216,7 @@
   "jobright:HARMAN International:6b008896e0dc961959281c3e": "2026-11-20T22:47:52+00:00",
   "jobright:HARMAN International:6b107f1d9889c8801051a987": "2026-12-12T07:51:51+00:00",
   "jobright:HUB International:6afddc30f3e7976cc610970c": "2026-11-18T20:33:58+00:00",
+  "jobright:Henry Ford Health:6b2963bb095adb91852910d7": "2026-12-21T23:36:48+00:00",
   "jobright:Hewlett Packard Enterprise:6a91ddb79864261ccd29f642": "2026-11-18T03:41:40+00:00",
   "jobright:Highmark Health:6aff49feb88323bd981bd927": "2026-11-20T00:56:14+00:00",
   "jobright:Hill's Pet Nutrition:6b087096cc765a1208d9c513": "2026-11-26T23:54:35+00:00",
@@ -250,6 +251,7 @@
   "jobright:KEEN:6aea0d9f440b469a1c0a9d72": "2026-11-25T23:24:44+00:00",
   "jobright:Kimray, Inc:6b284089b389ac6326ac9420": "2026-12-20T22:45:08+00:00",
   "jobright:Kimray, Inc:6b284166b389ac6326ac942a": "2026-12-21T01:34:10+00:00",
+  "jobright:Kimray, Inc:6b29956c8adab3bec5616fee": "2026-12-21T23:36:48+00:00",
   "jobright:Koch Engineered Solutions:6afbdba607bef169f5ffe441": "2026-11-18T03:41:40+00:00",
   "jobright:Koch:6adeacb30a4cc7090f97c429": "2026-11-18T03:41:40+00:00",
   "jobright:L3Harris Technologies:6af8232142ae65e2c8f3b187": "2026-11-18T03:41:40+00:00",
@@ -366,6 +368,7 @@
   "jobright:Samsung Semiconductor:6b0083df3a9a0230ab027f03": "2026-11-20T22:47:52+00:00",
   "jobright:Samsung Semiconductor:6b2166d2232bf49fe2e7107f": "2026-12-16T06:27:51+00:00",
   "jobright:Santander:6b25bd94b389ac6326ac370f": "2026-12-19T02:42:10+00:00",
+  "jobright:Santander:6b295ba0b389ac6326acc7b1": "2026-12-21T23:36:48+00:00",
   "jobright:Seaman Corporation:6b1a0e8d75b6738bbb62d24a": "2026-12-10T07:35:40+00:00",
   "jobright:ServiceNow:6af795743ba46d7b6c1686e2": "2026-11-18T03:41:40+00:00",
   "jobright:ServiceNow:6af795788242286400646f8c": "2026-11-18T03:41:40+00:00",
@@ -470,6 +473,7 @@
   "jobright:United Educators:6b0f4329f9455b0083ac0662": "2026-12-02T09:02:49+00:00",
   "jobright:United Educators:6b1192bfa7230599b17d9029": "2026-12-04T07:21:33+00:00",
   "jobright:United Educators:6b202416999440b862fdad03": "2026-12-15T13:00:18+00:00",
+  "jobright:United Educators:6b29539414df4cb6e63cfe07": "2026-12-21T23:36:48+00:00",
   "jobright:Valorantum:6b003aead1fe3bc162e3a5ec": "2026-11-20T16:31:12+00:00",
   "jobright:Valorantum:6b0c468235efce80a22a41c2": "2026-11-29T18:53:47+00:00",
   "jobright:Vanguard:6b2433cf4f423626a864d4e7": "2026-12-17T23:54:42+00:00",
@@ -637,6 +641,7 @@
   "sig:great american insurance group|technical product management intern summer 2027|cincinnati": "2026-11-18T03:41:40+00:00",
   "sig:great american insurance group|underwriting product management intern year round|cincinnati": "2026-11-18T03:41:40+00:00",
   "sig:harman international|intern product strategy|united states": "2026-11-20T22:47:52+00:00",
+  "sig:henry ford health|college intern product operations hybrid in troy mi health alliance plan|troy": "2026-12-21T23:36:48+00:00",
   "sig:hewlett packard enterprise|product management intern master s mba|spring": "2026-11-18T03:41:40+00:00",
   "sig:highmark health|summer 2027 product management and development intern|pennsylvania": "2026-11-20T00:56:14+00:00",
   "sig:hill s pet nutrition|digital product management intern|overland park": "2026-11-26T23:54:35+00:00",
@@ -666,6 +671,7 @@
   "sig:iridium|product management internship summer 2027|mclean": "2026-12-16T06:27:51+00:00",
   "sig:jewelers mutual group|product intern summer of 2027|neenah": "2026-11-20T16:31:12+00:00",
   "sig:keen|ai product management intern|portland": "2026-11-25T23:24:44+00:00",
+  "sig:kimray inc|product management intern summer 2027|oklahoma city": "2026-12-21T23:36:48+00:00",
   "sig:kimray inc|product management intern|oklahoma city": "2026-12-20T22:45:08+00:00",
   "sig:koch engineered solutions|molex product management internship 2027 aerospace defense solutions|georgetown": "2026-11-18T03:41:40+00:00",
   "sig:koch|product management intern|minneapolis": "2026-11-18T03:41:40+00:00",
@@ -778,6 +784,7 @@
   "sig:samsung semiconductor|product management intern|plano": "2026-12-16T06:27:51+00:00",
   "sig:samsung semiconductor|product management tools and automation intern|plano": "2026-11-20T22:47:52+00:00",
   "sig:samsung semiconductor|technical product management intern d2c shopping experiences mobile consumer electronics|mountain view": "2026-11-18T03:41:40+00:00",
+  "sig:santander|2027 digital product management summer intern|boston": "2026-12-21T23:36:48+00:00",
   "sig:santander|2027 digital product management transformation summer intern|new york": "2026-12-19T02:42:10+00:00",
   "sig:sas|summer 2027 iot product strategy intern master s|cary": "2026-11-18T03:41:40+00:00",
   "sig:seaman corporation|product management pricing intern|wooster": "2026-12-10T07:35:40+00:00",
