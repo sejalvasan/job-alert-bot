@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 6,
-  "workday:NVIDIA": 51
+  "workday:Adobe": 7,
+  "workday:NVIDIA": 52
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -282,6 +282,7 @@
   "jobright:Momentive:6b20236de336e7f922a2b6d5": "2026-12-15T13:00:18+00:00",
   "jobright:Motorola Mobility (a Lenovo Company):6b0f675031395938f8c40e33": "2026-12-02T09:02:49+00:00",
   "jobright:Motorola Solutions:6b21b4533313803f2058034e": "2026-12-16T06:27:51+00:00",
+  "jobright:Munich Re:6b29c6438c05d77f412746b0": "2026-12-22T04:08:43+00:00",
   "jobright:NJM Insurance Group:6b1c1be8959ce4f699bf9c90": "2026-12-12T07:51:51+00:00",
   "jobright:NVIDIA:6ae56a7eeab1f967309814f6": "2026-11-26T23:54:35+00:00",
   "jobright:NVIDIA:6af205b062fb9f5fcd892d97": "2026-11-18T03:41:40+00:00",
@@ -400,6 +401,7 @@
   "jobright:State Street:6affdc3b865dbcc3f26feee5": "2026-11-20T07:55:49+00:00",
   "jobright:Stirista:6aa85377930bff471a2a6810": "2026-12-10T07:35:40+00:00",
   "jobright:T-Mobile:6af64c62323c531f31e31f23": "2026-11-18T03:41:40+00:00",
+  "jobright:T-Mobile:6b29b57fb389ac6326acfd90": "2026-12-22T04:08:43+00:00",
   "jobright:TE Connectivity:6b11c43e1ea92104b5f856ae": "2026-12-04T07:21:33+00:00",
   "jobright:Tanium:6b13074b593d8542eff536f8": "2026-12-04T23:16:03+00:00",
   "jobright:Teamworks:6ae4b729d7424a2a828e7d52": "2026-11-21T18:15:00+00:00",
@@ -701,6 +703,7 @@
   "sig:momentive|summer 2027 product management intern|friendly": "2026-12-15T13:00:18+00:00",
   "sig:motorola mobility a lenovo company|product management intern summer 2027|chicago": "2026-12-02T09:02:49+00:00",
   "sig:motorola solutions|public safety product operations intern summer 2027 internship|chicago": "2026-12-16T06:27:51+00:00",
+  "sig:munich re|product intern|hartford": "2026-12-22T04:08:43+00:00",
   "sig:netapp|intern product manager|research triangle park": "2026-11-18T03:41:40+00:00",
   "sig:nikkiso clean energy industrial gases|product management intern|huntington beach": "2026-11-25T04:30:30+00:00",
   "sig:njm insurance group|insurance product management analyst intern|trenton": "2026-12-12T07:51:51+00:00",
@@ -811,6 +814,7 @@
   "sig:steris|product management intern summer 2027|mentor": "2026-12-05T21:27:30+00:00",
   "sig:stirista|product management intern|san antonio": "2026-12-10T07:35:40+00:00",
   "sig:t mobile|summer 2027 data product internship|bellevue": "2026-11-18T03:41:40+00:00",
+  "sig:t mobile|summer 2027 product manager ai consumer services internship|bellevue": "2026-12-22T04:08:43+00:00",
   "sig:tanium|product management intern summer 2027|addison": "2026-12-04T23:16:03+00:00",
   "sig:te connectivity|product management intern|middletown": "2026-12-04T07:21:33+00:00",
   "sig:teamworks|product management mba intern|united states": "2026-11-21T18:15:00+00:00",
