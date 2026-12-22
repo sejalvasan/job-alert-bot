@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 8,
-  "workday:NVIDIA": 53
+  "workday:Adobe": 9,
+  "workday:NVIDIA": 54
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,7 +52,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-21",
+ "last_heartbeat": "2026-12-22",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -215,6 +215,7 @@
   "jobright:Great American Insurance Group:6afc826963fb67454cf79329": "2026-11-18T03:41:40+00:00",
   "jobright:HARMAN International:6b008896e0dc961959281c3e": "2026-11-20T22:47:52+00:00",
   "jobright:HARMAN International:6b107f1d9889c8801051a987": "2026-12-12T07:51:51+00:00",
+  "jobright:HSB - Hartford Steam Boiler:6b2a7f4a2c400b47be4a0eba": "2026-12-22T18:05:42+00:00",
   "jobright:HUB International:6afddc30f3e7976cc610970c": "2026-11-18T20:33:58+00:00",
   "jobright:Henry Ford Health:6b2963bb095adb91852910d7": "2026-12-21T23:36:48+00:00",
   "jobright:Hewlett Packard Enterprise:6a91ddb79864261ccd29f642": "2026-11-18T03:41:40+00:00",
@@ -427,6 +428,7 @@
   "jobright:TikTok:6a7c2fc1d77e8156a8e3155c": "2026-12-04T07:21:33+00:00",
   "jobright:TikTok:6a7c2fc877d5f033c4b8dbd3": "2026-12-04T07:21:33+00:00",
   "jobright:TikTok:6a7c2fc8a346cb6c8d5ed2d0": "2026-11-25T04:30:30+00:00",
+  "jobright:TikTok:6a7c2fcfd77e8156a8e3155f": "2026-12-22T18:05:42+00:00",
   "jobright:TikTok:6a7d10d4a346cb6c8d5f18ab": "2026-12-04T16:10:30+00:00",
   "jobright:TikTok:6a7ed2afe2030208f276aafe": "2026-12-04T16:10:30+00:00",
   "jobright:TikTok:6a7ed2e1179e4f7b7e8d8afe": "2026-12-04T16:10:30+00:00",
@@ -651,6 +653,7 @@
   "sig:holland america line|intern product management pcl|fort lauderdale": "2026-11-18T03:41:40+00:00",
   "sig:honeywell technologies|product management intern mba|atlanta": "2026-11-28T21:27:58+00:00",
   "sig:honeywell technologies|product management intern richardson tx|richardson": "2026-12-04T07:21:33+00:00",
+  "sig:hsb hartford steam boiler|product intern|hartford": "2026-12-22T18:05:42+00:00",
   "sig:hub international|ai product analyst intern|chicago": "2026-11-18T20:33:58+00:00",
   "sig:ibm|ai foundations technical product management internship 2027|cambridge": "2026-11-25T23:24:44+00:00",
   "sig:ibm|product management intern 2027|yorktown heights": "2026-11-26T23:54:35+00:00",
@@ -841,6 +844,7 @@
   "sig:tiktok|poi content product manager intern tiktok local services 2027 start|san jose": "2026-11-20T16:31:12+00:00",
   "sig:tiktok|product management project intern tiktok shop operations 2026 start bs ms|seattle": "2026-11-18T03:41:40+00:00",
   "sig:tiktok|product manager intern ads interface and platform 2027 summer|san jose": "2026-12-04T07:21:33+00:00",
+  "sig:tiktok|product manager intern ads interface and platform 2027 summer|seattle": "2026-12-22T18:05:42+00:00",
   "sig:tiktok|product manager intern commerce ads 2027 summer|san jose": "2026-12-04T07:21:33+00:00",
   "sig:tiktok|product manager intern content and service ads 2027 summer mba|san jose": "2026-11-18T03:41:40+00:00",
   "sig:tiktok|product manager intern content and services 2027 summer|san jose": "2026-12-04T16:10:30+00:00",
