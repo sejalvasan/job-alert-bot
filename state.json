@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 13,
-  "workday:NVIDIA": 58
+  "workday:Adobe": 14,
+  "workday:NVIDIA": 59
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -241,6 +241,7 @@
   "jobright:IDMe:6aa013ea3b5aa83237b06cbf": "2026-11-18T12:13:04+00:00",
   "jobright:IEEE:6b22a1ced650a1260a4254ae": "2026-12-16T23:29:19+00:00",
   "jobright:IEEE:6b22ad091088b4cc18e422c6": "2026-12-16T17:27:55+00:00",
+  "jobright:INNIO Group:6b2bf2083e6a59afa76ca280": "2026-12-23T21:41:46+00:00",
   "jobright:Illumio:6b04cdfe7fd2e33bde0979f5": "2026-11-24T01:46:23+00:00",
   "jobright:Illumio:6b04d06858147eafa2996755": "2026-11-24T11:39:23+00:00",
   "jobright:Illumio:6b04d17e7fd2e33bde097b0c": "2026-11-24T11:39:23+00:00",
@@ -319,6 +320,8 @@
   "jobright:Panduit:6b119e033e3468f6f3db8313": "2026-12-04T07:21:33+00:00",
   "jobright:ParetoHealth:6ae88d40a2a252e21942745b": "2026-11-24T01:46:23+00:00",
   "jobright:ParetoHealth:6b21e8597f1a1669054d43a8": "2026-12-16T06:27:51+00:00",
+  "jobright:Pegasystems:6b2c03b68933287d37336edd": "2026-12-23T21:41:46+00:00",
+  "jobright:Pegasystems:6b2c03bca09435ffa576f867": "2026-12-23T21:41:46+00:00",
   "jobright:Pierce Manufacturing:6b0479e5a72582cade08ddf7": "2026-11-24T01:46:23+00:00",
   "jobright:Pinterest:6b1c926e90b92e4d0cd57ff1": "2026-12-12T07:51:51+00:00",
   "jobright:Podium:6b0f4178e67c242f77940052": "2026-12-02T09:02:49+00:00",
@@ -407,6 +410,8 @@
   "jobright:T-Mobile:6af64c62323c531f31e31f23": "2026-11-18T03:41:40+00:00",
   "jobright:T-Mobile:6b29b57fb389ac6326acfd90": "2026-12-22T04:08:43+00:00",
   "jobright:TE Connectivity:6b11c43e1ea92104b5f856ae": "2026-12-04T07:21:33+00:00",
+  "jobright:TE Connectivity:6b242af5e1324869ae9fd8e4": "2026-12-23T21:41:46+00:00",
+  "jobright:TE Connectivity:6b2c0d00c59bb841665fafbb": "2026-12-23T21:41:46+00:00",
   "jobright:Tanium:6b13074b593d8542eff536f8": "2026-12-04T23:16:03+00:00",
   "jobright:Teamworks:6ae4b729d7424a2a828e7d52": "2026-11-21T18:15:00+00:00",
   "jobright:Tencent:6a97143fe4e60e4b8da5be99": "2026-11-20T22:47:52+00:00",
@@ -673,6 +678,7 @@
   "sig:illumio|product management intern solution economics|sunnyvale": "2026-11-24T01:46:23+00:00",
   "sig:illumio|product manager intern|sunnyvale": "2026-11-24T11:39:23+00:00",
   "sig:illumio|technical product management intern|sunnyvale": "2026-11-24T11:39:23+00:00",
+  "sig:innio group|product management intern|waukesha": "2026-12-23T21:41:46+00:00",
   "sig:insulet corporation|intern product management june august 2027 hybrid|massachusetts": "2026-12-02T09:02:49+00:00",
   "sig:intermetro industries corporation|intern product management|wilkes barre": "2026-12-23T03:01:32+00:00",
   "sig:intuitive|product management mba intern|sunnyvale": "2026-11-25T04:30:30+00:00",
@@ -754,6 +760,7 @@
   "sig:paretohealth|product manager summer intern|philadelphia": "2026-11-24T01:46:23+00:00",
   "sig:pcb piezotronics inc|product management intern|depew": "2026-11-18T03:41:40+00:00",
   "sig:pcb piezotronics inc|product management sales intern|depew": "2026-11-18T03:41:40+00:00",
+  "sig:pegasystems|product management intern|waltham": "2026-12-23T21:41:46+00:00",
   "sig:pierce manufacturing|product intern summer 2027|new hudson": "2026-11-24T01:46:23+00:00",
   "sig:pinterest|product manager intern 2027 usa|san francisco": "2026-12-12T07:51:51+00:00",
   "sig:podium|product intern|lehi": "2026-12-02T09:02:49+00:00",
