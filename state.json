@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 15,
-  "workday:NVIDIA": 60
+  "workday:Adobe": 16,
+  "workday:NVIDIA": 61
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -71,6 +71,7 @@
   "jobright:Addepar:6afb51057f9ead6668ea0d9a": "2026-11-18T03:41:40+00:00",
   "jobright:Adobe:6abd88028ff3fb9b3bc7133b": "2026-11-18T03:41:40+00:00",
   "jobright:Adobe:6b0f202b7e6652edfa94f02f": "2026-12-02T09:02:49+00:00",
+  "jobright:Adobe:6b2c5b07c59bb841665fd668": "2026-12-24T08:11:22+00:00",
   "jobright:Aether Field:6b1fbdb0cc9b43b09beb2bb0": "2026-12-14T16:40:07+00:00",
   "jobright:Aireon LLC:6b218b033313803f2057e87e": "2026-12-16T06:27:51+00:00",
   "jobright:Akamai Technologies:6b219cfd232bf49fe2e73c45": "2026-12-16T06:27:51+00:00",
@@ -150,6 +151,7 @@
   "jobright:Coach:6b201faccc9b43b09beb3d1f": "2026-12-15T13:00:18+00:00",
   "jobright:Coinbase:6aa08bdb500b01124c779b73": "2026-11-18T03:41:40+00:00",
   "jobright:Constellation Brands New Zealand & Australia:6b1b8b14fbb32daf57ac5251": "2026-12-11T15:42:49+00:00",
+  "jobright:Consumers Credit Union:6b2c5ef6c59bb841665fd76e": "2026-12-24T08:11:22+00:00",
   "jobright:CrowdStrike:6afe06bc8cffea7c97c8f73d": "2026-11-19T01:58:37+00:00",
   "jobright:Danaher:6b1afb674bab701e690ca698": "2026-12-11T00:36:10+00:00",
   "jobright:Danfoss:6b145a12b9ba3f5e952ff1b3": "2026-12-05T21:27:30+00:00",
@@ -541,6 +543,7 @@
   "sig:addepar|technical product management intern adx summer 2027|new york": "2026-11-18T03:41:40+00:00",
   "sig:addepar|technical product management intern adx summer 2027|new york city metropolitan area": "2026-11-18T03:41:40+00:00",
   "sig:addepar|technical product management intern adx|new york": "2026-11-18T03:41:40+00:00",
+  "sig:adobe|2027 intern gtm ai product management intern|san jose": "2026-12-24T08:11:22+00:00",
   "sig:adobe|2027 intern product manager adobe com ai acquisition growth|san jose": "2026-12-02T09:02:49+00:00",
   "sig:adobe|2027 mba intern product manager|san jose": "2026-11-18T03:41:40+00:00",
   "sig:aether field|product management intern|mequon": "2026-12-14T16:40:07+00:00",
@@ -604,6 +607,7 @@
   "sig:coinbase|associate product manager intern|san francisco": "2026-11-18T02:33:09+00:00",
   "sig:coinbase|forward deployed engineer intern hr technology|new york": "2026-11-18T02:33:09+00:00",
   "sig:constellation brands new zealand australia|intern sales enablement product management|rochester": "2026-12-11T15:42:49+00:00",
+  "sig:consumers credit union|product management intern summer 2027|lake forest": "2026-12-24T08:11:22+00:00",
   "sig:costar group|product intern richmond va summer 2027|richmond": "2026-11-24T01:46:23+00:00",
   "sig:crowdstrike|mba product manager intern|sunnyvale": "2026-11-19T01:58:37+00:00",
   "sig:csaa insurance group|product strategy development intern|arizona": "2026-11-21T03:32:29+00:00",
