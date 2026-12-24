@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 16,
-  "workday:NVIDIA": 61
+  "workday:Adobe": 17,
+  "workday:NVIDIA": 62
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,7 +52,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-23",
+ "last_heartbeat": "2026-12-24",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -174,6 +174,7 @@
   "jobright:Docusign:6b0e2dd94029c9324c3de150": "2026-12-01T11:14:24+00:00",
   "jobright:Docusign:6b1a1b7282dc2339512e32fe": "2026-12-17T20:44:43+00:00",
   "jobright:Docusign:6b1b5c2f8a4d453428b01b74": "2026-12-17T23:54:42+00:00",
+  "jobright:Dodge Industrial:6b104fe0311724ec505f800c": "2026-12-24T15:42:59+00:00",
   "jobright:Dorman Products:6ad1767118608b6f36f8437f": "2026-11-28T13:55:09+00:00",
   "jobright:Dorman Products:6af5b847f10ae27369e1317b": "2026-12-20T19:36:28+00:00",
   "jobright:Dorman Products:6af5b849323c531f31e2c433": "2026-11-28T13:55:09+00:00",
@@ -626,6 +627,7 @@
   "sig:docusign|product manager intern abuse protection|san francisco": "2026-11-25T23:24:44+00:00",
   "sig:docusign|product manager intern innovation|san francisco": "2026-12-01T11:14:24+00:00",
   "sig:docusign|product manager intern|san francisco": "2026-11-21T03:32:29+00:00",
+  "sig:dodge industrial|engineering product management co op|simpsonville": "2026-12-24T15:42:59+00:00",
   "sig:dorman products|heavy duty product intern|colmar": "2026-11-28T13:55:09+00:00",
   "sig:dorman products|product intern job details dorman products|colmar": "2026-11-28T13:55:09+00:00",
   "sig:dorman products|product intern|colmar": "2026-11-28T13:55:09+00:00",
