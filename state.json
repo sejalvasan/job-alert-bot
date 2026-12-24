@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 17,
-  "workday:NVIDIA": 62
+  "workday:Adobe": 18,
+  "workday:NVIDIA": 63
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -84,6 +84,7 @@
   "jobright:Appian:6a626314f805ef6ff4232944": "2026-11-29T18:53:47+00:00",
   "jobright:Aptiv:6ad7f1b1e4b94611ab84ab0d": "2026-12-04T07:21:33+00:00",
   "jobright:Arch Insurance Group Inc.:6b10943447161f4e18f5d462": "2026-12-03T11:21:24+00:00",
+  "jobright:Arch Insurance Group Inc.:6b1d366f4818b9566e31bb6d": "2026-12-24T20:53:00+00:00",
   "jobright:Arch Insurance Group Inc.:6b203977e336e7f922a2bf1c": "2026-12-15T13:00:18+00:00",
   "jobright:AriensCo:6b007d6c0f536e0ba72745b9": "2026-11-20T22:47:52+00:00",
   "jobright:Aspen Technology:6aaaeb558e1bf0f764af74a7": "2026-11-20T22:47:52+00:00",
@@ -267,6 +268,7 @@
   "jobright:Lennox:6b0ef642b92357529f91f571": "2026-12-02T09:02:49+00:00",
   "jobright:Lennox:6b11bc6b3e3468f6f3dbaa04": "2026-12-04T07:21:33+00:00",
   "jobright:Lenovo:6b0f77354b9d4901f11d499d": "2026-12-02T09:02:49+00:00",
+  "jobright:Lenovo:6b2d2ecebaa602310700bd68": "2026-12-24T20:53:00+00:00",
   "jobright:LexisNexis Risk Solutions:6b0d95e42899ca384738809e": "2026-11-30T22:45:44+00:00",
   "jobright:Lowe's Companies, Inc.:6aa863d72ed333b4ea5cf374": "2026-11-18T03:41:40+00:00",
   "jobright:Lucid Software:6afe37970324c008a17e5806": "2026-11-19T01:58:37+00:00",
@@ -327,6 +329,7 @@
   "jobright:Pegasystems:6b2c03b68933287d37336edd": "2026-12-23T21:41:46+00:00",
   "jobright:Pegasystems:6b2c03bca09435ffa576f867": "2026-12-23T21:41:46+00:00",
   "jobright:Pegasystems:6b2c2f853e6a59afa76cc491": "2026-12-24T01:57:18+00:00",
+  "jobright:Pegasystems:6b2c2f893e6a59afa76cc499": "2026-12-24T20:53:00+00:00",
   "jobright:Pegasystems:6b2c2f90b9c5ea21ace0be2f": "2026-12-24T01:57:18+00:00",
   "jobright:Pierce Manufacturing:6b0479e5a72582cade08ddf7": "2026-11-24T01:46:23+00:00",
   "jobright:Pinterest:6b1c926e90b92e4d0cd57ff1": "2026-12-12T07:51:51+00:00",
