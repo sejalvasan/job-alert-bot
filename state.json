@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 18,
-  "workday:NVIDIA": 63
+  "workday:Adobe": 19,
+  "workday:NVIDIA": 64
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -78,6 +78,7 @@
   "jobright:Allied Solutions LLC:6ad1310c3d3a5aa909b388ac": "2026-11-28T21:27:58+00:00",
   "jobright:Amazon:6a722b0b71acd469eeda6576": "2026-11-18T03:41:40+00:00",
   "jobright:Amazon:6a87975925fc4e7ae3daddd7": "2026-11-18T03:41:40+00:00",
+  "jobright:Amazon:6b2d983e236dc79e96def3dd": "2026-12-25T00:57:10+00:00",
   "jobright:American Modern Insurance Group:6b0e518ebfbd3c7230fb1a73": "2026-12-01T11:14:24+00:00",
   "jobright:Amplify:6ad66a85950ef68d51839aa2": "2026-12-02T09:02:49+00:00",
   "jobright:Apex Tool Group, LLC:6b24444d4f423626a864dc1a": "2026-12-17T23:54:42+00:00",
