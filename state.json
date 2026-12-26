@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 23,
-  "workday:NVIDIA": 68
+  "workday:Adobe": 24,
+  "workday:NVIDIA": 69
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -339,6 +339,8 @@
   "jobright:Positronic Amphenol:6afe33f80cde47528ec12dfd": "2026-11-19T01:58:37+00:00",
   "jobright:Princess Cruises:6afb167c5305ed998d919b2c": "2026-11-18T03:41:40+00:00",
   "jobright:Princess Cruises:6afb24ae04af1c9f075c442c": "2026-11-18T03:41:40+00:00",
+  "jobright:Progress Rail, A Caterpillar Company:6ae50195d7424a2a828eacd5": "2026-12-26T05:55:42+00:00",
+  "jobright:Progress Rail, A Caterpillar Company:6ae511cf77c09cb3bd4b1950": "2026-12-26T05:55:42+00:00",
   "jobright:Prologis:6ace87a44f3229123da3cc89": "2026-11-25T23:24:44+00:00",
   "jobright:PulteGroup:6b210e141622c669628f7d5e": "2026-12-15T13:00:18+00:00",
   "jobright:PulteGroup:6b21a1681622c669628fcb04": "2026-12-16T06:27:51+00:00",
@@ -780,6 +782,7 @@
   "sig:positronic amphenol|product management intern|springfield": "2026-11-19T01:58:37+00:00",
   "sig:princess cruises|intern ecommerce product intern|fort lauderdale": "2026-11-18T03:41:40+00:00",
   "sig:princess cruises|intern product management pcl|fort lauderdale": "2026-11-18T03:41:40+00:00",
+  "sig:progress rail a caterpillar company|summer 2027 product management intern|la grange": "2026-12-26T05:55:42+00:00",
   "sig:prologis|ai product management intern|denver": "2026-11-25T23:24:44+00:00",
   "sig:pultegroup|product strategy intern summer 2027 pgp title|coppell": "2026-12-15T13:00:18+00:00",
   "sig:pyrotek|intern product management|spokane": "2026-11-19T01:58:37+00:00",
