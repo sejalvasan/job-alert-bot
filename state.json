@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 34,
-  "workday:NVIDIA": 79
+  "workday:Adobe": 35,
+  "workday:NVIDIA": 80
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,7 +52,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-27",
+ "last_heartbeat": "2026-12-28",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -88,6 +88,7 @@
   "jobright:Arch Insurance Group Inc.:6b1d366f4818b9566e31bb6d": "2026-12-24T20:53:00+00:00",
   "jobright:Arch Insurance Group Inc.:6b203977e336e7f922a2bf1c": "2026-12-15T13:00:18+00:00",
   "jobright:AriensCo:6b007d6c0f536e0ba72745b9": "2026-11-20T22:47:52+00:00",
+  "jobright:AriensCo:6b329a94241a73c892d4c1a8": "2026-12-28T20:44:24+00:00",
   "jobright:Aspen Technology:6aaaeb558e1bf0f764af74a7": "2026-11-20T22:47:52+00:00",
   "jobright:Atlassian:6afedcc7c1c02a9acd80741c": "2026-11-19T18:43:49+00:00",
   "jobright:Axos Bank:6ac44ae9372c01f6cd735269": "2026-11-19T09:54:31+00:00",
