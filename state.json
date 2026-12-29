@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 36,
-  "workday:NVIDIA": 81
+  "workday:Adobe": 37,
+  "workday:NVIDIA": 82
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -246,6 +246,7 @@
   "jobright:ICE:6b109210fb61782b6f9d0c01": "2026-12-03T11:21:24+00:00",
   "jobright:ICE:6b20142a5db7d5b78193a4dc": "2026-12-16T06:27:51+00:00",
   "jobright:ICE:6b2016c8e8907145b65b4ef9": "2026-12-15T13:00:18+00:00",
+  "jobright:ICIMS:6b3375f2cf95b79b8de628d0": "2026-12-29T11:01:34+00:00",
   "jobright:IDMe:6aa013ea3b5aa83237b06cbf": "2026-11-18T12:13:04+00:00",
   "jobright:IEEE:6b22a1ced650a1260a4254ae": "2026-12-16T23:29:19+00:00",
   "jobright:IEEE:6b22ad091088b4cc18e422c6": "2026-12-16T17:27:55+00:00",
@@ -312,6 +313,7 @@
   "jobright:NVIDIA:6b07aacc1c953ffe4a37de3d": "2026-12-02T09:02:49+00:00",
   "jobright:NVIDIA:6b1747b5b9f85466568f51fb": "2026-12-08T07:53:36+00:00",
   "jobright:NVIDIA:6b1844ce125a56f8b6ca14cc": "2026-12-08T19:52:50+00:00",
+  "jobright:NVIDIA:6b330d5fa1c613142a3bd3eb": "2026-12-29T11:01:34+00:00",
   "jobright:NetApp:6af8956a35427cce9bb2e4c1": "2026-11-18T03:41:40+00:00",
   "jobright:Nikkiso Clean Energy & Industrial Gases:6b062a08460ce5352ae3ebf7": "2026-11-25T04:30:30+00:00",
   "jobright:Nikkiso Clean Energy & Industrial Gases:6b0650b887d3139cb4fa0991": "2026-11-25T14:52:51+00:00",
@@ -435,6 +437,7 @@
   "jobright:Teradata:6b00e84e2ad6cde5ef24ff18": "2026-11-21T03:32:29+00:00",
   "jobright:Teradata:6b03be5dba759e898387b91a": "2026-11-23T14:26:56+00:00",
   "jobright:Teradata:6b03be603482807223d85075": "2026-12-11T15:42:49+00:00",
+  "jobright:Teradata:6b3334564eb7c84abddb41b0": "2026-12-29T11:01:34+00:00",
   "jobright:Tesla:6b0389e6754c32e575311ffb": "2026-11-23T04:03:19+00:00",
   "jobright:Texas Gas Transmission:6b2057fbcc9b43b09beb5115": "2026-12-15T13:00:18+00:00",
   "jobright:The Church of Jesus Christ of Latter-day Saints:6b1741bdde7588c096cb19c9": "2026-12-08T07:53:36+00:00",
@@ -692,6 +695,7 @@
   "sig:icapital|product management summer 2027 intern|new york": "2026-11-20T22:47:52+00:00",
   "sig:ice|summer internship program 2027 product management intern|atlanta": "2026-12-03T11:21:24+00:00",
   "sig:ice|summer internship program 2027 product strategy intern|jacksonville": "2026-11-18T03:41:40+00:00",
+  "sig:icims|product management intern summer 2027|holmdel": "2026-12-29T11:01:34+00:00",
   "sig:idme|summer intern 2027 product intern|mountain view": "2026-11-18T12:13:04+00:00",
   "sig:ieee|summer intern product management|piscataway": "2026-12-16T17:27:55+00:00",
   "sig:iheartmedia|digital product management intern|new york": "2026-12-05T04:25:07+00:00",
