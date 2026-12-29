@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 38,
-  "workday:NVIDIA": 83
+  "workday:Adobe": 39,
+  "workday:NVIDIA": 84
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -139,6 +139,7 @@
   "jobright:Carlisle Construction Materials:6adfc6e49e3e874dbfbb0251": "2026-11-25T04:30:30+00:00",
   "jobright:Carnival Corporation:6afb0e4b7f9ead6668e9dd26": "2026-11-18T03:41:40+00:00",
   "jobright:Carnival Corporation:6afb238b7d1820d918c26a66": "2026-11-18T03:41:40+00:00",
+  "jobright:Chobani:6b33e86d7705faf5cbe8bcfc": "2026-12-29T23:56:28+00:00",
   "jobright:Clearwater Analytics:6a975492246d697dcee04ee2": "2026-11-20T16:31:12+00:00",
   "jobright:Clearwater Analytics:6aad98bf3dbb1f8967cee786": "2026-11-20T22:47:52+00:00",
   "jobright:Clearwater Analytics:6aad98e63dbb1f8967cee7a8": "2026-11-20T16:31:12+00:00",
@@ -387,6 +388,7 @@
   "jobright:Salesforce:6b00c43b89d8ca1e849595f8": "2026-11-21T03:32:29+00:00",
   "jobright:Salesforce:6b00cb4ae0dc961959284562": "2026-11-21T11:41:33+00:00",
   "jobright:Salesforce:6b33da617705faf5cbe8b6b6": "2026-12-29T18:44:00+00:00",
+  "jobright:Salesforce:6b342585266ae79a6dd82a51": "2026-12-29T23:56:28+00:00",
   "jobright:Sallie Mae:6b1a8ce4b24cbc6d68328d17": "2026-12-11T00:36:10+00:00",
   "jobright:Sallie Mae:6b1b639d1cfd1407e7fe2b7d": "2026-12-11T15:42:49+00:00",
   "jobright:Samsung Electronics:6b220713dd5519aaec85f763": "2026-12-16T06:27:51+00:00",
@@ -610,6 +612,7 @@
   "sig:carlisle construction materials|product management intern|carlisle": "2026-11-25T04:30:30+00:00",
   "sig:carnival corporation|intern ecommerce product intern|fort lauderdale": "2026-11-18T03:41:40+00:00",
   "sig:carnival corporation|intern product management pcl|doral": "2026-11-18T03:41:40+00:00",
+  "sig:chobani|intern product strategy|new york": "2026-12-29T23:56:28+00:00",
   "sig:circor international inc|intern product management|monroe": "2026-11-29T18:53:47+00:00",
   "sig:clearwater analytics|product management intern|new york": "2026-11-19T18:43:49+00:00",
   "sig:clearwater analytics|technical product management intern|new york": "2026-11-20T16:31:12+00:00",
@@ -823,6 +826,7 @@
   "sig:sagesure|software product management intern|chicago": "2026-11-21T23:19:32+00:00",
   "sig:sage|technical product manager intern atlanta|atlanta": "2026-12-14T16:40:07+00:00",
   "sig:sage|technical product manager intern san jose|san jose": "2026-12-14T16:40:07+00:00",
+  "sig:salesforce|summer 2027 intern product management enterprise security|san francisco": "2026-12-29T23:56:28+00:00",
   "sig:salesforce|summer 2027 intern product management|san francisco": "2026-11-21T03:32:29+00:00",
   "sig:sallie mae|college intern product management student lending|newark": "2026-12-11T00:36:10+00:00",
   "sig:samsung electronics|product management intern|plano": "2026-12-16T06:27:51+00:00",
