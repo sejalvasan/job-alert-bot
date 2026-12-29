@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 37,
-  "workday:NVIDIA": 82
+  "workday:Adobe": 38,
+  "workday:NVIDIA": 83
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,7 +52,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-28",
+ "last_heartbeat": "2026-12-29",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -386,6 +386,7 @@
   "jobright:SageSure:6b11c98da7230599b17dc46c": "2026-12-04T07:21:33+00:00",
   "jobright:Salesforce:6b00c43b89d8ca1e849595f8": "2026-11-21T03:32:29+00:00",
   "jobright:Salesforce:6b00cb4ae0dc961959284562": "2026-11-21T11:41:33+00:00",
+  "jobright:Salesforce:6b33da617705faf5cbe8b6b6": "2026-12-29T18:44:00+00:00",
   "jobright:Sallie Mae:6b1a8ce4b24cbc6d68328d17": "2026-12-11T00:36:10+00:00",
   "jobright:Sallie Mae:6b1b639d1cfd1407e7fe2b7d": "2026-12-11T15:42:49+00:00",
   "jobright:Samsung Electronics:6b220713dd5519aaec85f763": "2026-12-16T06:27:51+00:00",
