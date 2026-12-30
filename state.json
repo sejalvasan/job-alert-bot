@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 40,
-  "workday:NVIDIA": 85
+  "workday:Adobe": 41,
+  "workday:NVIDIA": 86
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -156,6 +156,7 @@
   "jobright:Coach USA:6b20861ea3e8a71b2c7e0f50": "2026-12-15T13:00:18+00:00",
   "jobright:Coach:6b201faccc9b43b09beb3d1f": "2026-12-15T13:00:18+00:00",
   "jobright:Coinbase:6aa08bdb500b01124c779b73": "2026-11-18T03:41:40+00:00",
+  "jobright:Complication:6b34715c8c97ce6de2979807": "2026-12-30T12:05:54+00:00",
   "jobright:Constellation Brands New Zealand & Australia:6b1b8b14fbb32daf57ac5251": "2026-12-11T15:42:49+00:00",
   "jobright:Consumers Credit Union:6b2c5ef6c59bb841665fd76e": "2026-12-24T08:11:22+00:00",
   "jobright:CrowdStrike:6afe06bc8cffea7c97c8f73d": "2026-11-19T01:58:37+00:00",
@@ -418,6 +419,7 @@
   "jobright:Signify:6ae38b01d45dc30fb7d2a669": "2026-11-20T16:31:12+00:00",
   "jobright:Signify:6ae4ffc1eab1f9673097ed14": "2026-11-21T18:15:00+00:00",
   "jobright:Signify:6b0aaec6aaf0c31c7c971fc2": "2026-12-14T01:56:16+00:00",
+  "jobright:SmartMove Solutions:6b34cd402b2e0b30a524741a": "2026-12-30T12:05:54+00:00",
   "jobright:Smartsheet:6b1a5079acbb325ef7208c24": "2026-12-11T00:36:10+00:00",
   "jobright:Snowflake:6b0619c40e7eacd1ea646171": "2026-11-25T04:30:30+00:00",
   "jobright:Snowflake:6b06c30b134c107bbeafbae9": "2026-11-25T14:52:51+00:00",
@@ -626,6 +628,7 @@
   "sig:coach|2027 product management intern|paramus": "2026-12-15T13:00:18+00:00",
   "sig:coinbase|associate product manager intern|san francisco": "2026-11-18T02:33:09+00:00",
   "sig:coinbase|forward deployed engineer intern hr technology|new york": "2026-11-18T02:33:09+00:00",
+  "sig:complication|product management user research intern|berkeley": "2026-12-30T12:05:54+00:00",
   "sig:constellation brands new zealand australia|intern sales enablement product management|rochester": "2026-12-11T15:42:49+00:00",
   "sig:consumers credit union|product management intern summer 2027|lake forest": "2026-12-24T08:11:22+00:00",
   "sig:costar group|product intern richmond va summer 2027|richmond": "2026-11-24T01:46:23+00:00",
@@ -849,6 +852,7 @@
   "sig:siemens energy|product management intern summer 2027|orlando": "2026-12-17T03:25:52+00:00",
   "sig:signify|product management intern cooper lighting solutions spring 2027|aurora": "2026-11-21T18:15:00+00:00",
   "sig:signify|product management intern cooper lighting solutions spring 2027|peachtree city": "2026-11-20T16:31:12+00:00",
+  "sig:smartmove solutions|product management intern|santa clara": "2026-12-30T12:05:54+00:00",
   "sig:smartsheet|product management internship ai experiences team|bellevue": "2026-12-11T00:36:10+00:00",
   "sig:snowflake|product management intern summer 2027|menlo park": "2026-11-25T04:30:30+00:00",
   "sig:snowflake|product management intern summer 2027|us ca menlo park": "2026-11-25T04:30:30+00:00",
