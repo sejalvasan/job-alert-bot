@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 39,
-  "workday:NVIDIA": 84
+  "workday:Adobe": 40,
+  "workday:NVIDIA": 85
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -389,6 +389,7 @@
   "jobright:Salesforce:6b00cb4ae0dc961959284562": "2026-11-21T11:41:33+00:00",
   "jobright:Salesforce:6b33da617705faf5cbe8b6b6": "2026-12-29T18:44:00+00:00",
   "jobright:Salesforce:6b342585266ae79a6dd82a51": "2026-12-29T23:56:28+00:00",
+  "jobright:Salesforce:6b344b08cf95b79b8de6618e": "2026-12-30T04:26:48+00:00",
   "jobright:Sallie Mae:6b1a8ce4b24cbc6d68328d17": "2026-12-11T00:36:10+00:00",
   "jobright:Sallie Mae:6b1b639d1cfd1407e7fe2b7d": "2026-12-11T15:42:49+00:00",
   "jobright:Samsung Electronics:6b220713dd5519aaec85f763": "2026-12-16T06:27:51+00:00",
