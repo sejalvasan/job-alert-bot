@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 44,
-  "workday:NVIDIA": 89
+  "workday:Adobe": 45,
+  "workday:NVIDIA": 90
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,7 +52,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-30",
+ "last_heartbeat": "2026-12-31",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -523,6 +523,8 @@
   "jobright:Vertiv:6a8cb5a225fc4e7ae3dba124": "2026-11-18T03:41:40+00:00",
   "jobright:Vertiv:6a8dc2e5cc0cf27068524f37": "2026-11-20T16:31:12+00:00",
   "jobright:Vertiv:6ac95b426355f8776ff18c58": "2026-11-21T18:15:00+00:00",
+  "jobright:Vizient:6aecec5b3967d67f635a1041": "2026-12-31T15:18:49+00:00",
+  "jobright:Vizient:6aecee923a3fa7f03ea8a918": "2026-12-31T15:18:49+00:00",
   "jobright:WEG Electric Corp. (USA):6b244946155d4348d2e2db08": "2026-12-17T23:54:42+00:00",
   "jobright:Walmart:6b00ae38dfa58e4c244dd655": "2026-11-21T03:32:29+00:00",
   "jobright:WhiteOptics LLC:6b015e2edf73191d2e6b1137": "2026-12-04T07:21:33+00:00",
@@ -942,6 +944,8 @@
   "sig:vertiv|it systems product management intern summer 2027|westerville": "2026-11-28T21:27:58+00:00",
   "sig:vertiv|product management intern mba summer 2027|delaware": "2026-11-28T21:27:58+00:00",
   "sig:vertiv|product management intern summer 2027|delaware": "2026-11-18T03:41:40+00:00",
+  "sig:vizient|2027 summer internship product operations metrics reporting|irving": "2026-12-31T15:18:49+00:00",
+  "sig:vizient|2027 summer internship product operations|irving": "2026-12-31T15:18:49+00:00",
   "sig:walmart|summer 2027 mba intern apd product manager mba|bentonville": "2026-11-21T03:32:29+00:00",
   "sig:weg electric corp usa|product management intern|duluth": "2026-12-17T23:54:42+00:00",
   "sig:whiteoptics llc|finance ai product management intern onsite job details acuity inc|atlanta": "2026-12-04T07:21:33+00:00",
