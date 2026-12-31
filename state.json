@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 45,
-  "workday:NVIDIA": 90
+  "workday:Adobe": 46,
+  "workday:NVIDIA": 91
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -525,6 +525,7 @@
   "jobright:Vertiv:6ac95b426355f8776ff18c58": "2026-11-21T18:15:00+00:00",
   "jobright:Vizient:6aecec5b3967d67f635a1041": "2026-12-31T15:18:49+00:00",
   "jobright:Vizient:6aecee923a3fa7f03ea8a918": "2026-12-31T15:18:49+00:00",
+  "jobright:Vizient:6aed01a73967d67f635a1afe": "2026-12-31T21:26:42+00:00",
   "jobright:WEG Electric Corp. (USA):6b244946155d4348d2e2db08": "2026-12-17T23:54:42+00:00",
   "jobright:Walmart:6b00ae38dfa58e4c244dd655": "2026-11-21T03:32:29+00:00",
   "jobright:WhiteOptics LLC:6b015e2edf73191d2e6b1137": "2026-12-04T07:21:33+00:00",
