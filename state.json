@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 48,
-  "workday:NVIDIA": 93
+  "workday:Adobe": 49,
+  "workday:NVIDIA": 94
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -52,7 +52,7 @@
   "lever:Spotify",
   "ashby:Snowflake"
  ],
- "last_heartbeat": "2026-12-31",
+ "last_heartbeat": "2027-01-01",
  "seen": {
   "amazon:Amazon:10499684": "2026-11-18T02:33:09+00:00",
   "amazon:Amazon:10509639": "2026-11-18T02:33:09+00:00",
@@ -67,6 +67,7 @@
   "greenhouse:Pinterest:8443069": "2026-12-12T07:51:51+00:00",
   "greenhouse:Roblox:8347779": "2026-12-18T03:05:10+00:00",
   "jobright:3M:6b245e6bd32cd76f641e828c": "2026-12-17T23:54:42+00:00",
+  "jobright:ASTM International:6b3755dbd5e448a481eba212": "2027-01-01T17:35:54+00:00",
   "jobright:Addepar:6afb151c04af1c9f075c3b01": "2026-11-18T03:41:40+00:00",
   "jobright:Addepar:6afb51057f9ead6668ea0d9a": "2026-11-18T03:41:40+00:00",
   "jobright:Adobe:6abd88028ff3fb9b3bc7133b": "2026-11-18T03:41:40+00:00",
@@ -454,6 +455,7 @@
   "jobright:The Church of Jesus Christ of Latter-day Saints:6b1741bdde7588c096cb19c9": "2026-12-08T07:53:36+00:00",
   "jobright:The Church of Jesus Christ of Latter-day Saints:6b3728296887318a209d24ff": "2027-01-01T09:19:56+00:00",
   "jobright:The Church of Jesus Christ of Latter-day Saints:6b373ef158d1f68124154ddb": "2027-01-01T09:19:56+00:00",
+  "jobright:The Church of Jesus Christ of Latter-day Saints:6b377cbfd5e448a481eba76d": "2027-01-01T17:35:54+00:00",
   "jobright:The Peacock Inn:6b14f480741fcdbeaa472754": "2026-12-06T10:48:53+00:00",
   "jobright:The Walt Disney Company:6b1c7c268765b02ed79b7886": "2026-12-12T07:51:51+00:00",
   "jobright:The Walt Disney Company:6b1c976c2e69ff207dfbc43e": "2026-12-12T07:51:51+00:00",
@@ -595,6 +597,7 @@
   "sig:arch insurance group inc|digital product management ui ux intern|greensboro": "2026-12-15T13:00:18+00:00",
   "sig:ariensco|product management intern|brillion": "2026-11-20T22:47:52+00:00",
   "sig:aspen technology|product owner intern product management summer 2027|bedford": "2026-11-20T22:47:52+00:00",
+  "sig:astm international|intern product management|united states": "2027-01-01T17:35:54+00:00",
   "sig:atlassian|product management intern 2027 summer u s|san francisco": "2026-11-19T18:43:49+00:00",
   "sig:axos bank|product intern|edison": "2026-11-19T09:54:31+00:00",
   "sig:axos bank|product intern|los angeles": "2026-11-19T09:54:31+00:00",
