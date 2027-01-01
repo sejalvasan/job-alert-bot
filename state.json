@@ -4,8 +4,8 @@
   "workday:NVIDIA": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n            width: 100%;\n            font-family: 'Roboto', s"
  },
  "errors": {
-  "workday:Adobe": 46,
-  "workday:NVIDIA": 91
+  "workday:Adobe": 47,
+  "workday:NVIDIA": 92
  },
  "initialized": [
   "greenhouse:Stripe",
@@ -447,6 +447,7 @@
   "jobright:Teradata:6b03be5dba759e898387b91a": "2026-11-23T14:26:56+00:00",
   "jobright:Teradata:6b03be603482807223d85075": "2026-12-11T15:42:49+00:00",
   "jobright:Teradata:6b3334564eb7c84abddb41b0": "2026-12-29T11:01:34+00:00",
+  "jobright:Teradata:6b36c9514d43cd23618cf658": "2027-01-01T01:58:54+00:00",
   "jobright:Tesla:6b0389e6754c32e575311ffb": "2026-11-23T04:03:19+00:00",
   "jobright:Texas Gas Transmission:6b2057fbcc9b43b09beb5115": "2026-12-15T13:00:18+00:00",
   "jobright:The Church of Jesus Christ of Latter-day Saints:6b1741bdde7588c096cb19c9": "2026-12-08T07:53:36+00:00",
@@ -882,6 +883,7 @@
   "sig:tencent|tencent cloud cpaas product management intern|palo alto": "2026-11-20T22:47:52+00:00",
   "sig:teradata|ai studio product manager intern|san diego": "2026-11-20T07:55:49+00:00",
   "sig:teradata|product manager intern agentic developer platform|san diego": "2026-11-21T03:32:29+00:00",
+  "sig:teradata|product manager intern agentic developer platform|united states": "2027-01-01T01:58:54+00:00",
   "sig:tesla|internship product manager residential energy engineering winter spring 2027|palo alto": "2026-11-23T04:03:19+00:00",
   "sig:texas gas transmission|innovation product management intern|houston": "2026-12-15T13:00:18+00:00",
   "sig:the church of jesus christ of latter day saints|product management intern|salt lake city": "2026-12-08T07:53:36+00:00",
